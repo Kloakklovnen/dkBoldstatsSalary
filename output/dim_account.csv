@@ -1,0 +1,45 @@
+account_key;item_code;item_label_da;item_label_en;category;unit_type
+1;avg_employees;Gennemsnitligt antal ansatte;Average number of employees;employees;count
+2;capex_intangible_assets;Køb af immaterielle anlægsaktiver;Purchase of intangible assets (incl. player registrations);cash_flow;monetary
+3;capex_property_plant_equipment;Køb af materielle anlægsaktiver;Purchase of property, plant and equipment;cash_flow;monetary
+4;cash_and_cash_equivalents;Likvide beholdninger;Cash and cash equivalents;balance_sheet;monetary
+5;cash_flow_financing;Pengestrøm fra finansieringsaktivitet;Cash flow from financing activities;cash_flow;monetary
+6;cash_flow_investing;Pengestrøm fra investeringsaktivitet;Cash flow from investing activities;cash_flow;monetary
+7;cash_flow_operating;Pengestrøm fra driftsaktivitet;Cash flow from operating activities;cash_flow;monetary
+8;contributed_capital;Virksomhedskapital;Contributed/issued capital;balance_sheet;monetary
+9;current_assets;Omsætningsaktiver;Current assets;balance_sheet;monetary
+10;current_liabilities;Kortfristede gældsforpligtelser;Current liabilities;balance_sheet;monetary
+11;depreciation_amortisation_impairment;Af- og nedskrivninger;Depreciation, amortisation and impairment losses;income_statement;monetary
+12;dividend_paid;Udbetalt udbytte;Dividend paid;cash_flow;monetary
+13;finance_expenses;Finansielle omkostninger;Finance expenses;income_statement;monetary
+14;finance_income;Finansielle indtægter;Finance income;income_statement;monetary
+15;gross_result;Bruttoresultat;Gross result;income_statement;monetary
+16;income_from_investments;Indtægter af kapitalandele;Income from investments in group enterprises;income_statement;monetary
+17;intangible_assets;Immaterielle anlægsaktiver;Intangible assets;balance_sheet;monetary
+18;inventories;Varebeholdninger;Inventories;balance_sheet;monetary
+19;net_change_in_cash;Årets forskydning i likvider;Net increase/decrease in cash and cash equivalents;cash_flow;monetary
+20;net_financials;Finansielle poster, netto;Net financials;income_statement;monetary
+21;noncurrent_assets;Anlægsaktiver;Non-current assets;balance_sheet;monetary
+22;noncurrent_liabilities;Langfristede gældsforpligtelser;Non-current liabilities;balance_sheet;monetary
+23;operating_profit;Resultat af primær drift;Operating profit/loss;income_statement;monetary
+24;other_external_expenses;Andre eksterne omkostninger;Other external expenses;income_statement;monetary
+25;other_operating_income;Andre driftsindtægter;Other operating income;income_statement;monetary
+26;other_staff_costs;Andre personaleomkostninger;Other employee expense;income_statement;monetary
+27;pension_costs;Pensioner;Post-employment (pension) benefit expense;income_statement;monetary
+28;profit_before_tax;Resultat før skat;Profit/loss before tax;income_statement;monetary
+29;profit_loss;Årets resultat;Profit/loss for the year;income_statement;monetary
+30;property_plant_equipment;Materielle anlægsaktiver;Property, plant and equipment;balance_sheet;monetary
+31;provisions;Hensatte forpligtelser;Provisions;balance_sheet;monetary
+32;raw_materials_consumables;Vareforbrug;Raw materials and consumables used;income_statement;monetary
+33;retained_earnings;Overført resultat;Retained earnings;balance_sheet;monetary
+34;revenue;Nettoomsætning;Revenue;income_statement;monetary
+35;share_premium;Overkurs ved emission;Share premium;balance_sheet;monetary
+36;social_security_costs;Andre omkostninger til social sikring;Social security contributions;income_statement;monetary
+37;staff_costs_total;Personaleomkostninger i alt;Total employee benefits expense;income_statement;monetary
+38;tax_expense;Skat af årets resultat;Tax expense;income_statement;monetary
+39;total_assets;Aktiver i alt;Total assets;balance_sheet;monetary
+40;total_equity;Egenkapital i alt;Total equity;balance_sheet;monetary
+41;total_equity_and_liabilities;Passiver i alt;Total equity and liabilities;balance_sheet;monetary
+42;total_liabilities;Gældsforpligtelser i alt;Total liabilities;balance_sheet;monetary
+43;trade_receivables;Tilgodehavender fra salg;Trade receivables;balance_sheet;monetary
+44;wages_and_salaries;Løn og gager;Wages and salaries;income_statement;monetary

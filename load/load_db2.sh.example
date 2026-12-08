@@ -1,0 +1,76 @@
+#!/usr/bin/env bash
+# Loads output/income_statement.csv into Db2 and rebuilds the Kimball
+# star schema (mart.*) from it. Safe to re-run: clears income_statement
+# before reloading, and build_kimball_star() itself does a full
+# clear+reload of mart.*.
+#
+# Db2's IMPORT utility runs client-side (reads the CSV from this
+# machine), unlike SQL Server's BULK INSERT, so no manual file copy is
+# needed here.
+#
+# Requires: the `db2` CLI client (catalogued or not - this script
+# catalogues the node/database itself, safe to re-run since catalog
+# errors from an already-catalogued entry are ignored). Run this as the
+# Db2 instance owner (e.g. db2inst1) - if `db2` isn't already on PATH
+# (e.g. running this script non-interactively rather than from a login
+# shell), it sources that user's db2profile below.
+set -euo pipefail
+
+if ! command -v db2 >/dev/null 2>&1 && [ -f "$HOME/sqllib/db2profile" ]; then
+    # shellcheck disable=SC1091
+    . "$HOME/sqllib/db2profile"
+fi
+
+# --- fill these in --------------------------------------------------
+DB2_HOST="db.example.com"
+DB2_PORT="50000"
+DB2_DATABASE="XBRLDB"          # remote database name
+DB2_ALIAS="xbrl"               # local catalog alias you want to use
+DB2_USER="db2inst1"
+DB2_PASSWORD="changeme"
+# ----------------------------------------------------------------------
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_DIR="$(dirname "$SCRIPT_DIR")"
+
+# The db2 CLI's exit code is 0/1/2 for success/info/warning and 4/8 for
+# real errors - this runs a db2 command but only stops the script on the
+# latter, so expected re-run warnings (SQL0605W/SQL4136W "already
+# exists", SQL0100W "no row found" on an empty table) don't trip "set -e".
+db2_tolerant() {
+    local rc=0
+    db2 "$@" || rc=$?
+    if [ "$rc" -gt 2 ]; then
+        echo "db2 command failed (exit $rc): db2 $*" >&2
+        exit "$rc"
+    fi
+}
+
+echo "==> Cataloguing remote node/database"
+# Uncatalog any existing entry first rather than tolerating "already
+# catalogued" as a no-op - otherwise a stale entry (e.g. from an earlier
+# run with the wrong DB2_HOST placeholder still in place) would silently
+# stick around even after you fix the values above and re-run this.
+db2 uncatalog node xbrlnode >/dev/null 2>&1 || true
+db2 catalog tcpip node xbrlnode remote "$DB2_HOST" server "$DB2_PORT"
+db2 uncatalog database "$DB2_ALIAS" >/dev/null 2>&1 || true
+db2 catalog database "$DB2_DATABASE" as "$DB2_ALIAS" at node xbrlnode
+db2 terminate
+
+echo "==> Connecting"
+db2 "CONNECT TO $DB2_ALIAS USER $DB2_USER USING $DB2_PASSWORD"
+
+echo "==> Creating income_statement table + mart.* Kimball star schema"
+# Uses "@" as the statement terminator - see the comment at the top of
+# ddl/db2.sql for why.
+db2_tolerant -td@ -f "$REPO_DIR/ddl/db2.sql"
+
+echo "==> Clearing income_statement and loading CSV"
+db2_tolerant "DELETE FROM income_statement"
+db2 "IMPORT FROM $REPO_DIR/output/income_statement.csv OF DEL MODIFIED BY CODEPAGE=1208 SKIPCOUNT 1 INSERT INTO income_statement"
+
+echo "==> Rebuilding Kimball star schema (mart.*)"
+db2 "CALL mart.build_kimball_star()"
+
+db2 terminate
+echo "==> Done."

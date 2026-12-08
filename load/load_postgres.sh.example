@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# Loads output/income_statement.csv into PostgreSQL and rebuilds the
+# Kimball star schema (mart.*) from it. Safe to re-run: truncates
+# income_statement before reloading, and build_kimball_star() itself
+# does a full clear+reload of mart.*.
+#
+# Requires: psql on PATH.
+set -euo pipefail
+
+# --- fill these in --------------------------------------------------
+PGHOST="db.example.com"
+PGPORT="5432"
+PGDATABASE="xbrl"
+PGUSER="xbrl_user"
+PGPASSWORD="changeme"
+# ----------------------------------------------------------------------
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_DIR="$(dirname "$SCRIPT_DIR")"
+
+export PGPASSWORD
+PSQL=(psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$PGDATABASE" -v ON_ERROR_STOP=1)
+
+echo "==> Creating income_statement table + mart.* Kimball star schema"
+"${PSQL[@]}" -f "$REPO_DIR/ddl/postgresql.sql"
+
+echo "==> Clearing income_statement and loading CSV"
+"${PSQL[@]}" -c "TRUNCATE TABLE income_statement;"
+"${PSQL[@]}" -c "\copy income_statement FROM '$REPO_DIR/output/income_statement.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8', FORCE_NULL (period_start))"
+
+echo "==> Rebuilding Kimball star schema (mart.*)"
+"${PSQL[@]}" -c "CALL mart.build_kimball_star();"
+
+echo "==> Done."

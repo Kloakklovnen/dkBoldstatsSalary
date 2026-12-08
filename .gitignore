@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Filled-in load scripts contain real host/user/password - only the
+# *.example templates (with placeholders) are tracked. Copy one to
+# drop the ".example" suffix and fill in your own values locally.
+load/load_db2.sh
+load/load_postgres.sh
+load/load_mssql.sh

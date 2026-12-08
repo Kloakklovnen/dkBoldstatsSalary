@@ -1,0 +1,53 @@
+#!/usr/bin/env bash
+# Loads output/income_statement.csv into MS SQL Server and rebuilds the
+# Kimball star schema (mart.*) from it. Safe to re-run: truncates
+# dbo.income_statement before reloading, and build_kimball_star itself
+# does a full clear+reload of mart.*.
+#
+# BULK INSERT reads the CSV from the SQL SERVER's own filesystem, not
+# from this machine - so this script converts the file locally, then
+# pauses for you to copy it onto the server (local disk, or a UNC/
+# network share the SQL Server service account can read) before
+# continuing.
+#
+# Requires: sqlcmd on PATH, iconv (for the UTF-8 -> UTF-16LE convert).
+set -euo pipefail
+
+# --- fill these in --------------------------------------------------
+MSSQL_HOST="db.example.com"
+MSSQL_PORT="1433"
+MSSQL_DATABASE="xbrl"
+MSSQL_USER="sa"
+MSSQL_PASSWORD="changeme"
+# Path to the CSV as the SQL SERVER PROCESS will see it (not this
+# machine) once you've copied it there, e.g.:
+MSSQL_SERVER_CSV_PATH='C:\data\income_statement_utf16.csv'
+# ----------------------------------------------------------------------
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_DIR="$(dirname "$SCRIPT_DIR")"
+
+SQLCMD=(sqlcmd -S "$MSSQL_HOST,$MSSQL_PORT" -U "$MSSQL_USER" -P "$MSSQL_PASSWORD" -d "$MSSQL_DATABASE" -C)
+
+echo "==> Creating dbo.income_statement table + mart.* Kimball star schema"
+"${SQLCMD[@]}" -i "$REPO_DIR/ddl/mssql.sql"
+
+echo "==> Converting CSV to UTF-16LE with BOM (so Danish æøå survive BULK INSERT"
+echo "    on SQL Server for Linux, which rejects the CODEPAGE option - on"
+echo "    Windows you can skip this and use CODEPAGE = '65001' instead, see"
+echo "    the comment at the top of ddl/mssql.sql)"
+iconv -f UTF-8 -t UTF-16LE "$REPO_DIR/output/income_statement.csv" > /tmp/income_statement_utf16.csv
+printf '\xff\xfe' | cat - /tmp/income_statement_utf16.csv > /tmp/income_statement_utf16_bom.csv
+
+echo "==> Copy /tmp/income_statement_utf16_bom.csv to this path on the SQL Server host:"
+echo "        $MSSQL_SERVER_CSV_PATH"
+read -r -p "    Press enter once it's in place there... "
+
+echo "==> Clearing income_statement and loading CSV"
+"${SQLCMD[@]}" -Q "TRUNCATE TABLE dbo.income_statement;"
+"${SQLCMD[@]}" -Q "BULK INSERT dbo.income_statement FROM '$MSSQL_SERVER_CSV_PATH' WITH (FORMAT='CSV', FIRSTROW=2, FIELDTERMINATOR=',', ROWTERMINATOR='0x0a00', DATAFILETYPE='widechar');"
+
+echo "==> Rebuilding Kimball star schema (mart.*)"
+"${SQLCMD[@]}" -Q "EXEC mart.build_kimball_star;"
+
+echo "==> Done."
