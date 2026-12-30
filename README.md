@@ -60,7 +60,10 @@ skal ændres.
 `capex_intangible_assets`/`capex_property_plant_equipment`
 (pengestrømsopgørelsens investeringsaktivitet-linjer) er en
 transfermarked/capex-proxy — `capex_intangible_assets` for en
-fodboldklub er domineret af spillerkøb. Et tidligere, andet begreb
+fodboldklub er domineret af spillerkøb. `proceeds_intangible_assets`
+er modstykket: penge modtaget i året fra salg af immaterielle aktiver
+(primært spillersalg), ikke den bogførte salgsgevinst. Ikke alle klubber
+oplyser den. Et tidligere, andet begreb
 (`AdditionsToIntangibleAssets`) blev overvejet til dette og forkastet,
 fordi det tagges opdelt pr. aktivklasse via en dimension uden et
 samlet selskabstotal; disse pengestrømsopgørelses-begreber har ikke

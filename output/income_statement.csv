@@ -13,6 +13,7 @@ AGF,AGF,83839910,2013,2012-07-01,2013-06-30,cash_flow,cash_flow_financing,Penges
 AGF,AGF,83839910,2013,2012-07-01,2013-06-30,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-4210000.0,DKK,consolidated,X-95E3EC38-20141029_161614_091.xml2014.xml
 AGF,AGF,83839910,2013,2012-07-01,2013-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,11168000.0,DKK,consolidated,X-95E3EC38-20141029_161614_091.xml2014.xml
 AGF,AGF,83839910,2013,2012-07-01,2013-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,1812000.0,DKK,consolidated,X-95E3EC38-20141029_161614_091.xml2014.xml
+AGF,AGF,83839910,2013,2012-07-01,2013-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,10708000.0,DKK,consolidated,X-95E3EC38-20141029_161614_091.xml2014.xml
 AGF,AGF,83839910,2013,,2013-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,58004000.0,DKK,consolidated,X-95E3EC38-20141029_161614_091.xml2014.xml
 AGF,AGF,83839910,2013,,2013-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,22370000.0,DKK,consolidated,X-95E3EC38-20141029_161614_091.xml2014.xml
 AGF,AGF,83839910,2013,,2013-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,35634000.0,DKK,consolidated,X-95E3EC38-20141029_161614_091.xml2014.xml
@@ -42,6 +43,7 @@ AGF,AGF,83839910,2014,2013-07-01,2014-06-30,cash_flow,cash_flow_financing,Penges
 AGF,AGF,83839910,2014,2013-07-01,2014-06-30,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-1456000.0,DKK,consolidated,X-95E3EC38-20141029_161614_091.xml2014.xml
 AGF,AGF,83839910,2014,2013-07-01,2014-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,6140000.0,DKK,consolidated,X-95E3EC38-20141029_161614_091.xml2014.xml
 AGF,AGF,83839910,2014,2013-07-01,2014-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,3114000.0,DKK,consolidated,X-95E3EC38-20141029_161614_091.xml2014.xml
+AGF,AGF,83839910,2014,2013-07-01,2014-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,504000.0,DKK,consolidated,X-95E3EC38-20141029_161614_091.xml2014.xml
 AGF,AGF,83839910,2014,,2014-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,42479000.0,DKK,consolidated,X-95E3EC38-20141029_161614_091.xml2014.xml
 AGF,AGF,83839910,2014,,2014-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,22494000.0,DKK,consolidated,X-95E3EC38-20141029_161614_091.xml2014.xml
 AGF,AGF,83839910,2014,,2014-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,19985000.0,DKK,consolidated,X-95E3EC38-20141029_161614_091.xml2014.xml
@@ -70,6 +72,7 @@ AGF,AGF,83839910,2015,2014-07-01,2015-06-30,cash_flow,cash_flow_investing,Penges
 AGF,AGF,83839910,2015,2014-07-01,2015-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,50700000.0,DKK,consolidated,offentliggorelse2015.xml
 AGF,AGF,83839910,2015,2014-07-01,2015-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,2644000.0,DKK,consolidated,offentliggorelse2015.xml
 AGF,AGF,83839910,2015,2014-07-01,2015-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,1997000.0,DKK,consolidated,offentliggorelse2015.xml
+AGF,AGF,83839910,2015,2014-07-01,2015-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,8857000.0,DKK,consolidated,offentliggorelse2015.xml
 AGF,AGF,83839910,2015,,2015-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,57956000.0,DKK,consolidated,offentliggorelse2015.xml
 AGF,AGF,83839910,2015,,2015-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,16821000.0,DKK,consolidated,offentliggorelse2015.xml
 AGF,AGF,83839910,2015,,2015-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,41135000.0,DKK,consolidated,offentliggorelse2015.xml
@@ -98,6 +101,7 @@ AGF,AGF,83839910,2016,2015-07-01,2016-06-30,cash_flow,cash_flow_investing,Penges
 AGF,AGF,83839910,2016,2015-07-01,2016-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-8000.0,DKK,consolidated,offentliggorelse2016.xml
 AGF,AGF,83839910,2016,2015-07-01,2016-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,16051000.0,DKK,consolidated,offentliggorelse2016.xml
 AGF,AGF,83839910,2016,2015-07-01,2016-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,8913000.0,DKK,consolidated,offentliggorelse2016.xml
+AGF,AGF,83839910,2016,2015-07-01,2016-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,6020000.0,DKK,consolidated,offentliggorelse2016.xml
 AGF,AGF,83839910,2016,,2016-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,65523000.0,DKK,consolidated,offentliggorelse2016.xml
 AGF,AGF,83839910,2016,,2016-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,31683000.0,DKK,consolidated,offentliggorelse2016.xml
 AGF,AGF,83839910,2016,,2016-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,33840000.0,DKK,consolidated,offentliggorelse2016.xml
@@ -127,6 +131,7 @@ AGF,AGF,83839910,2017,2016-07-01,2017-06-30,cash_flow,cash_flow_investing,Penges
 AGF,AGF,83839910,2017,2016-07-01,2017-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,0.0,DKK,consolidated,2017.xml
 AGF,AGF,83839910,2017,2016-07-01,2017-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,6072000.0,DKK,consolidated,2017.xml
 AGF,AGF,83839910,2017,2016-07-01,2017-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,11303000.0,DKK,consolidated,2017.xml
+AGF,AGF,83839910,2017,2016-07-01,2017-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,2204000.0,DKK,consolidated,2017.xml
 AGF,AGF,83839910,2017,,2017-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,58389000.0,DKK,consolidated,2017.xml
 AGF,AGF,83839910,2017,,2017-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,37932000.0,DKK,consolidated,2017.xml
 AGF,AGF,83839910,2017,,2017-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,20457000.0,DKK,consolidated,2017.xml
@@ -186,6 +191,7 @@ AGF,AGF,83839910,2019,2018-07-01,2019-06-30,cash_flow,cash_flow_financing,Penges
 AGF,AGF,83839910,2019,2018-07-01,2019-06-30,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,30325000.0,DKK,consolidated,offentliggorelse2020.xml
 AGF,AGF,83839910,2019,2018-07-01,2019-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,8588000.0,DKK,consolidated,offentliggorelse2020.xml
 AGF,AGF,83839910,2019,2018-07-01,2019-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,3911000.0,DKK,consolidated,offentliggorelse2019.xml
+AGF,AGF,83839910,2019,2018-07-01,2019-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,12349000.0,DKK,consolidated,offentliggorelse2020.xml
 AGF,AGF,83839910,2019,,2019-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,97858000.0,DKK,consolidated,offentliggorelse2019.xml
 AGF,AGF,83839910,2019,,2019-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,33250000.0,DKK,consolidated,offentliggorelse2019.xml
 AGF,AGF,83839910,2019,,2019-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,64608000.0,DKK,consolidated,offentliggorelse2019.xml
@@ -218,6 +224,7 @@ AGF,AGF,83839910,2020,2019-07-01,2020-06-30,cash_flow,cash_flow_financing,Penges
 AGF,AGF,83839910,2020,2019-07-01,2020-06-30,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-16438000.0,DKK,consolidated,offentliggorelse2020.xml
 AGF,AGF,83839910,2020,2019-07-01,2020-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,10870000.0,DKK,consolidated,offentliggorelse2020.xml
 AGF,AGF,83839910,2020,2019-07-01,2020-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,5867000.0,DKK,consolidated,offentliggorelse2020.xml
+AGF,AGF,83839910,2020,2019-07-01,2020-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,14705000.0,DKK,consolidated,offentliggorelse2020.xml
 AGF,AGF,83839910,2020,,2020-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,132504000.0,DKK,consolidated,offentliggorelse2020.xml
 AGF,AGF,83839910,2020,,2020-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,44449000.0,DKK,consolidated,offentliggorelse2020.xml
 AGF,AGF,83839910,2020,,2020-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,88055000.0,DKK,consolidated,offentliggorelse2020.xml
@@ -249,6 +256,7 @@ AGF,AGF,83839910,2021,2020-07-01,2021-06-30,cash_flow,cash_flow_financing,Penges
 AGF,AGF,83839910,2021,2020-07-01,2021-06-30,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,3075000.0,DKK,consolidated,offentliggorelse2021.xml
 AGF,AGF,83839910,2021,2020-07-01,2021-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,18775000.0,DKK,consolidated,offentliggorelse2021.xml
 AGF,AGF,83839910,2021,2020-07-01,2021-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,4993000.0,DKK,consolidated,offentliggorelse2021.xml
+AGF,AGF,83839910,2021,2020-07-01,2021-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,28985000.0,DKK,consolidated,offentliggorelse2021.xml
 AGF,AGF,83839910,2021,,2021-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,164056000.0,DKK,consolidated,offentliggorelse2021.xml
 AGF,AGF,83839910,2021,,2021-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,58365000.0,DKK,consolidated,offentliggorelse2021.xml
 AGF,AGF,83839910,2021,,2021-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,105691000.0,DKK,consolidated,offentliggorelse2021.xml
@@ -281,6 +289,7 @@ AGF,AGF,213800NZF3NQOYOQUX61,2022,2021-07-01,2022-06-30,cash_flow,cash_flow_fina
 AGF,AGF,213800NZF3NQOYOQUX61,2022,2021-07-01,2022-06-30,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-16730000.0,DKK,consolidated,offentliggorelse2022.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2022,2021-07-01,2022-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,29461000.0,DKK,consolidated,offentliggorelse2022.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2022,2021-07-01,2022-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,5915000.0,DKK,consolidated,offentliggorelse2022.xml
+AGF,AGF,213800NZF3NQOYOQUX61,2022,2021-07-01,2022-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,2818000.0,DKK,consolidated,offentliggorelse2022.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2022,,2022-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,170906000.0,DKK,consolidated,offentliggorelse2022.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2022,,2022-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,74488000.0,DKK,consolidated,offentliggorelse2022.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2022,,2022-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,96418000.0,DKK,consolidated,offentliggorelse2022.xml
@@ -313,6 +322,7 @@ AGF,AGF,213800NZF3NQOYOQUX61,2023,2022-07-01,2023-06-30,cash_flow,cash_flow_fina
 AGF,AGF,213800NZF3NQOYOQUX61,2023,2022-07-01,2023-06-30,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,28429000.0,DKK,consolidated,offentliggorelse2023.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2023,2022-07-01,2023-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,29218000.0,DKK,consolidated,offentliggorelse2023.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2023,2022-07-01,2023-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,1254000.0,DKK,consolidated,offentliggorelse2023.xml
+AGF,AGF,213800NZF3NQOYOQUX61,2023,2022-07-01,2023-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,26480000.0,DKK,consolidated,offentliggorelse2023.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2023,,2023-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,210342000.0,DKK,consolidated,offentliggorelse2023.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2023,,2023-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,78470000.0,DKK,consolidated,offentliggorelse2023.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2023,,2023-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,131872000.0,DKK,consolidated,offentliggorelse2023.xml
@@ -345,6 +355,7 @@ AGF,AGF,213800NZF3NQOYOQUX61,2024,2023-07-01,2024-06-30,cash_flow,cash_flow_fina
 AGF,AGF,213800NZF3NQOYOQUX61,2024,2023-07-01,2024-06-30,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-25740000.0,DKK,consolidated,offentliggorelse2024.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2024,2023-07-01,2024-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,45225000.0,DKK,consolidated,offentliggorelse2024.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2024,2023-07-01,2024-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,26009000.0,DKK,consolidated,offentliggorelse2024.xml
+AGF,AGF,213800NZF3NQOYOQUX61,2024,2023-07-01,2024-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,46770000.0,DKK,consolidated,offentliggorelse2024.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2024,,2024-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,293729000.0,DKK,consolidated,offentliggorelse2024.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2024,,2024-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,142837000.0,DKK,consolidated,offentliggorelse2024.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2024,,2024-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,150892000.0,DKK,consolidated,offentliggorelse2024.xml
@@ -377,6 +388,7 @@ AGF,AGF,213800NZF3NQOYOQUX61,2025,2024-07-01,2025-06-30,cash_flow,cash_flow_fina
 AGF,AGF,213800NZF3NQOYOQUX61,2025,2024-07-01,2025-06-30,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,4231000.0,DKK,consolidated,offentliggorelse2025.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2025,2024-07-01,2025-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,45925000.0,DKK,consolidated,offentliggorelse2025.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2025,2024-07-01,2025-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,39583000.0,DKK,consolidated,offentliggorelse2025.xml
+AGF,AGF,213800NZF3NQOYOQUX61,2025,2024-07-01,2025-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,92061000.0,DKK,consolidated,offentliggorelse2025.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2025,,2025-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,290540000.0,DKK,consolidated,offentliggorelse2025.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2025,,2025-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,192483000.0,DKK,consolidated,offentliggorelse2025.xml
 AGF,AGF,213800NZF3NQOYOQUX61,2025,,2025-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,98057000.0,DKK,consolidated,offentliggorelse2025.xml
@@ -409,6 +421,7 @@ AGF,AGF,213800NZF3NQOYOQUX61,2026,2025-07-01,2026-06-30,cash_flow,cash_flow_fina
 AGF,AGF,213800NZF3NQOYOQUX61,2026,2025-07-01,2026-06-30,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,15280000.0,DKK,consolidated,offentliggorelse_2026.zip!agf-2026-06-30-da/reports/agf-2026-06-30-da.xhtml
 AGF,AGF,213800NZF3NQOYOQUX61,2026,2025-07-01,2026-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,32737000.0,DKK,consolidated,offentliggorelse_2026.zip!agf-2026-06-30-da/reports/agf-2026-06-30-da.xhtml
 AGF,AGF,213800NZF3NQOYOQUX61,2026,2025-07-01,2026-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,3592000.0,DKK,consolidated,offentliggorelse_2026.zip!agf-2026-06-30-da/reports/agf-2026-06-30-da.xhtml
+AGF,AGF,213800NZF3NQOYOQUX61,2026,2025-07-01,2026-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,57058000.0,DKK,consolidated,offentliggorelse_2026.zip!agf-2026-06-30-da/reports/agf-2026-06-30-da.xhtml
 AGF,AGF,213800NZF3NQOYOQUX61,2026,,2026-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,382339000.0,DKK,consolidated,offentliggorelse_2026.zip!agf-2026-06-30-da/reports/agf-2026-06-30-da.xhtml
 AGF,AGF,213800NZF3NQOYOQUX61,2026,,2026-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,184371000.0,DKK,consolidated,offentliggorelse_2026.zip!agf-2026-06-30-da/reports/agf-2026-06-30-da.xhtml
 AGF,AGF,213800NZF3NQOYOQUX61,2026,,2026-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,197968000.0,DKK,consolidated,offentliggorelse_2026.zip!agf-2026-06-30-da/reports/agf-2026-06-30-da.xhtml
@@ -437,6 +450,7 @@ FCK,FC København,15107707,2013,2013-01-01,2013-12-31,cash_flow,cash_flow_financ
 FCK,FC København,15107707,2013,2013-01-01,2013-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,41941000.0,DKK,consolidated,offentliggorelse2014.xml
 FCK,FC København,15107707,2013,2013-01-01,2013-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,37914000.0,DKK,consolidated,offentliggorelse2014.xml
 FCK,FC København,15107707,2013,2013-01-01,2013-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,71071000.0,DKK,consolidated,offentliggorelse2014.xml
+FCK,FC København,15107707,2013,2013-01-01,2013-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,50300000.0,DKK,consolidated,offentliggorelse2014.xml
 FCK,FC København,15107707,2013,,2013-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,2711681000.0,DKK,consolidated,offentliggorelse2014.xml
 FCK,FC København,15107707,2013,,2013-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,2416886000.0,DKK,consolidated,offentliggorelse2014.xml
 FCK,FC København,15107707,2013,,2013-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,294795000.0,DKK,consolidated,offentliggorelse2014.xml
@@ -466,6 +480,7 @@ FCK,FC København,15107707,2014,2014-01-01,2014-12-31,cash_flow,cash_flow_financ
 FCK,FC København,15107707,2014,2014-01-01,2014-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-27379000.0,DKK,consolidated,offentliggorelse2014.xml
 FCK,FC København,15107707,2014,2014-01-01,2014-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,94356000.0,DKK,consolidated,offentliggorelse2014.xml
 FCK,FC København,15107707,2014,2014-01-01,2014-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,91099000.0,DKK,consolidated,offentliggorelse2014.xml
+FCK,FC København,15107707,2014,2014-01-01,2014-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,90677000.0,DKK,consolidated,offentliggorelse2014.xml
 FCK,FC København,15107707,2014,,2014-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,2696308000.0,DKK,consolidated,offentliggorelse2014.xml
 FCK,FC København,15107707,2014,,2014-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,2486980000.0,DKK,consolidated,offentliggorelse2014.xml
 FCK,FC København,15107707,2014,,2014-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,209328000.0,DKK,consolidated,offentliggorelse2014.xml
@@ -495,6 +510,7 @@ FCK,FC København,15107707,2015,2015-01-01,2015-12-31,cash_flow,cash_flow_financ
 FCK,FC København,15107707,2015,2015-01-01,2015-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-26415000.0,DKK,consolidated,offentliggorelse2015.xml
 FCK,FC København,15107707,2015,2015-01-01,2015-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,53298000.0,DKK,consolidated,offentliggorelse2015.xml
 FCK,FC København,15107707,2015,2015-01-01,2015-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,203047000.0,DKK,consolidated,offentliggorelse2015.xml
+FCK,FC København,15107707,2015,2015-01-01,2015-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,8929000.0,DKK,consolidated,offentliggorelse2015.xml
 FCK,FC København,15107707,2015,,2015-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,2772325000.0,DKK,consolidated,offentliggorelse2015.xml
 FCK,FC København,15107707,2015,,2015-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,2585042000.0,DKK,consolidated,offentliggorelse2015.xml
 FCK,FC København,15107707,2015,,2015-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,187283000.0,DKK,consolidated,offentliggorelse2015.xml
@@ -525,6 +541,7 @@ FCK,FC København,15107707,2016,2016-01-01,2016-12-31,cash_flow,cash_flow_financ
 FCK,FC København,15107707,2016,2016-01-01,2016-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,19570000.0,DKK,consolidated,offentliggorelse2016.xml
 FCK,FC København,15107707,2016,2016-01-01,2016-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,87031000.0,DKK,consolidated,offentliggorelse2016.xml
 FCK,FC København,15107707,2016,2016-01-01,2016-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,86588000.0,DKK,consolidated,offentliggorelse2016.xml
+FCK,FC København,15107707,2016,2016-01-01,2016-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,68663000.0,DKK,consolidated,offentliggorelse2016.xml
 FCK,FC København,15107707,2016,,2016-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,2772144000.0,DKK,consolidated,offentliggorelse2016.xml
 FCK,FC København,15107707,2016,,2016-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,2478793000.0,DKK,consolidated,offentliggorelse2016.xml
 FCK,FC København,15107707,2016,,2016-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,293351000.0,DKK,consolidated,offentliggorelse2016.xml
@@ -555,6 +572,7 @@ FCK,FC København,15107707,2017,2017-01-01,2017-12-31,cash_flow,cash_flow_financ
 FCK,FC København,15107707,2017,2017-01-01,2017-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-22353000.0,DKK,consolidated,offentliggorelse2017.xml
 FCK,FC København,15107707,2017,2017-01-01,2017-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,133320000.0,DKK,consolidated,offentliggorelse2017.xml
 FCK,FC København,15107707,2017,2017-01-01,2017-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,118158000.0,DKK,consolidated,offentliggorelse2017.xml
+FCK,FC København,15107707,2017,2017-01-01,2017-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,104001000.0,DKK,consolidated,offentliggorelse2017.xml
 FCK,FC København,15107707,2017,,2017-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,2817521000.0,DKK,consolidated,offentliggorelse2017.xml
 FCK,FC København,15107707,2017,,2017-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,2572495000.0,DKK,consolidated,offentliggorelse2017.xml
 FCK,FC København,15107707,2017,,2017-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,245026000.0,DKK,consolidated,offentliggorelse2017.xml
@@ -585,6 +603,7 @@ FCK,FC København,15107707,2018,2018-01-01,2018-12-31,cash_flow,cash_flow_financ
 FCK,FC København,15107707,2018,2018-01-01,2018-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,14854000.0,DKK,consolidated,offentliggorelse2018.xml
 FCK,FC København,15107707,2018,2018-01-01,2018-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,117297000.0,DKK,consolidated,offentliggorelse2018.xml
 FCK,FC København,15107707,2018,2018-01-01,2018-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,44635000.0,DKK,consolidated,offentliggorelse2018.xml
+FCK,FC København,15107707,2018,2018-01-01,2018-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,127293000.0,DKK,consolidated,offentliggorelse2018.xml
 FCK,FC København,15107707,2018,,2018-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,2557062000.0,DKK,consolidated,offentliggorelse2018.xml
 FCK,FC København,15107707,2018,,2018-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,2245816000.0,DKK,consolidated,offentliggorelse2018.xml
 FCK,FC København,15107707,2018,,2018-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,311246000.0,DKK,consolidated,offentliggorelse2018.xml
@@ -615,6 +634,7 @@ FCK,FC København,15107707,2019,2019-01-01,2019-12-31,cash_flow,cash_flow_financ
 FCK,FC København,15107707,2019,2019-01-01,2019-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,10439000.0,DKK,consolidated,offentliggorelse2019.xml
 FCK,FC København,15107707,2019,2019-01-01,2019-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,152288000.0,DKK,consolidated,offentliggorelse2019.xml
 FCK,FC København,15107707,2019,2019-01-01,2019-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,39099000.0,DKK,consolidated,offentliggorelse2019.xml
+FCK,FC København,15107707,2019,2019-01-01,2019-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,116727000.0,DKK,consolidated,offentliggorelse2019.xml
 FCK,FC København,15107707,2019,,2019-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,2672930000.0,DKK,consolidated,offentliggorelse2019.xml
 FCK,FC København,15107707,2019,,2019-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,2327442000.0,DKK,consolidated,offentliggorelse2019.xml
 FCK,FC København,15107707,2019,,2019-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,345488000.0,DKK,consolidated,offentliggorelse2019.xml
@@ -648,6 +668,7 @@ FCK,FC København,15107707,2020,2020-01-01,2020-12-31,cash_flow,cash_flow_financ
 FCK,FC København,15107707,2020,2020-01-01,2020-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,46573000.0,DKK,consolidated,offentliggorelse2020.xml
 FCK,FC København,15107707,2020,2020-01-01,2020-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,122681000.0,DKK,consolidated,offentliggorelse2020.xml
 FCK,FC København,15107707,2020,2020-01-01,2020-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,172080000.0,DKK,consolidated,offentliggorelse2020.xml
+FCK,FC København,15107707,2020,2020-01-01,2020-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,98447000.0,DKK,consolidated,offentliggorelse2020.xml
 FCK,FC København,15107707,2020,,2020-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,2870109000.0,DKK,consolidated,offentliggorelse2020.xml
 FCK,FC København,15107707,2020,,2020-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,2362572000.0,DKK,consolidated,offentliggorelse2020.xml
 FCK,FC København,15107707,2020,,2020-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,507537000.0,DKK,consolidated,offentliggorelse2020.xml
@@ -680,6 +701,7 @@ FCK,FC København,213800ZRY1MCTFK8PQ94,2021,2021-01-01,2021-12-31,cash_flow,cash
 FCK,FC København,213800ZRY1MCTFK8PQ94,2021,2021-01-01,2021-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-61436000.0,DKK,consolidated,offentliggorelse2021.xml
 FCK,FC København,213800ZRY1MCTFK8PQ94,2021,2021-01-01,2021-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,88170000.0,DKK,consolidated,offentliggorelse2021.xml
 FCK,FC København,213800ZRY1MCTFK8PQ94,2021,2021-01-01,2021-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,208129000.0,DKK,consolidated,offentliggorelse2021.xml
+FCK,FC København,213800ZRY1MCTFK8PQ94,2021,2021-01-01,2021-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,119394000.0,DKK,consolidated,offentliggorelse2021.xml
 FCK,FC København,213800ZRY1MCTFK8PQ94,2021,,2021-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,2784700000.0,DKK,consolidated,offentliggorelse2021.xml
 FCK,FC København,213800ZRY1MCTFK8PQ94,2021,,2021-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,2521473000.0,DKK,consolidated,offentliggorelse2021.xml
 FCK,FC København,213800ZRY1MCTFK8PQ94,2021,,2021-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,263227000.0,DKK,consolidated,offentliggorelse2021.xml
@@ -711,6 +733,7 @@ FCK,FC København,213800ZRY1MCTFK8PQ94,2022,2022-01-01,2022-12-31,cash_flow,cash
 FCK,FC København,213800ZRY1MCTFK8PQ94,2022,2022-01-01,2022-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,5496000.0,DKK,consolidated,offentliggorelse2022.xml
 FCK,FC København,213800ZRY1MCTFK8PQ94,2022,2022-01-01,2022-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,172998000.0,DKK,consolidated,offentliggorelse2022.xml
 FCK,FC København,213800ZRY1MCTFK8PQ94,2022,2022-01-01,2022-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,197894000.0,DKK,consolidated,offentliggorelse2022.xml
+FCK,FC København,213800ZRY1MCTFK8PQ94,2022,2022-01-01,2022-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,187297000.0,DKK,consolidated,offentliggorelse2022.xml
 FCK,FC København,213800ZRY1MCTFK8PQ94,2022,,2022-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,3177387000.0,DKK,consolidated,offentliggorelse2022.xml
 FCK,FC København,213800ZRY1MCTFK8PQ94,2022,,2022-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,2833955000.0,DKK,consolidated,offentliggorelse2022.xml
 FCK,FC København,213800ZRY1MCTFK8PQ94,2022,,2022-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,343432000.0,DKK,consolidated,offentliggorelse2022.xml
@@ -1195,6 +1218,7 @@ FC_Nordsjælland,FC Nordsjælland,24257703,2021,2021-01-01,2021-12-31,cash_flow,
 FC_Nordsjælland,FC Nordsjælland,24257703,2021,2021-01-01,2021-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,17374213.0,DKK,consolidated,offentliggorelse2021.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2021,2021-01-01,2021-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,906372.0,DKK,consolidated,offentliggorelse2021.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2021,2021-01-01,2021-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,7964095.0,DKK,consolidated,offentliggorelse2021.xml
+FC_Nordsjælland,FC Nordsjælland,24257703,2021,2021-01-01,2021-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,85059000.0,DKK,consolidated,offentliggorelse2022.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2021,,2021-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,294799563.0,DKK,consolidated,offentliggorelse2021.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2021,,2021-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,20342095.0,DKK,consolidated,offentliggorelse2021.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2021,,2021-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,274457468.0,DKK,consolidated,offentliggorelse2021.xml
@@ -1229,6 +1253,7 @@ FC_Nordsjælland,FC Nordsjælland,24257703,2022,2022-01-01,2022-12-31,cash_flow,
 FC_Nordsjælland,FC Nordsjælland,24257703,2022,2022-01-01,2022-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-11978844.0,DKK,consolidated,offentliggorelse2022.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2022,2022-01-01,2022-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,30242478.0,DKK,consolidated,offentliggorelse2022.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2022,2022-01-01,2022-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,13622912.0,DKK,consolidated,offentliggorelse2022.xml
+FC_Nordsjælland,FC Nordsjælland,24257703,2022,2022-01-01,2022-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,124655078.0,DKK,consolidated,offentliggorelse2022.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2022,,2022-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,248269681.0,DKK,consolidated,offentliggorelse2022.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2022,,2022-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,49082708.0,DKK,consolidated,offentliggorelse2022.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2022,,2022-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,199186973.0,DKK,consolidated,offentliggorelse2022.xml
@@ -1263,6 +1288,7 @@ FC_Nordsjælland,FC Nordsjælland,24257703,2023,2023-01-01,2023-12-31,cash_flow,
 FC_Nordsjælland,FC Nordsjælland,24257703,2023,2023-01-01,2023-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-57124523.0,DKK,consolidated,offentliggorelse2023.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2023,2023-01-01,2023-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,55661054.0,DKK,consolidated,offentliggorelse2023.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2023,2023-01-01,2023-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,441717.0,DKK,consolidated,offentliggorelse2023.xml
+FC_Nordsjælland,FC Nordsjælland,24257703,2023,2023-01-01,2023-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,289877191.0,DKK,consolidated,offentliggorelse2023.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2023,,2023-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,333369945.0,DKK,consolidated,offentliggorelse2023.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2023,,2023-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,73382017.0,DKK,consolidated,offentliggorelse2023.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2023,,2023-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,259987928.0,DKK,consolidated,offentliggorelse2023.xml
@@ -1296,6 +1322,7 @@ FC_Nordsjælland,FC Nordsjælland,24257703,2024,2024-01-01,2024-12-31,cash_flow,
 FC_Nordsjælland,FC Nordsjælland,24257703,2024,2024-01-01,2024-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-16023419.0,DKK,consolidated,offentliggorelse2024.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2024,2024-01-01,2024-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,11000000.0,DKK,consolidated,offentliggorelse2024.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2024,2024-01-01,2024-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,0.0,DKK,consolidated,offentliggorelse2024.xml
+FC_Nordsjælland,FC Nordsjælland,24257703,2024,2024-01-01,2024-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,147989305.0,DKK,consolidated,offentliggorelse2024.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2024,,2024-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,451298682.0,DKK,consolidated,offentliggorelse2024.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2024,,2024-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,39237877.0,DKK,consolidated,offentliggorelse2024.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2024,,2024-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,412060805.0,DKK,consolidated,offentliggorelse2024.xml
@@ -1329,6 +1356,7 @@ FC_Nordsjælland,FC Nordsjælland,24257703,2025,2025-01-01,2025-12-31,cash_flow,
 FC_Nordsjælland,FC Nordsjælland,24257703,2025,2025-01-01,2025-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,34669757.0,DKK,consolidated,offentliggorelse2025.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2025,2025-01-01,2025-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,55857000.0,DKK,consolidated,offentliggorelse2025.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2025,2025-01-01,2025-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,3875841.0,DKK,consolidated,offentliggorelse2025.xml
+FC_Nordsjælland,FC Nordsjælland,24257703,2025,2025-01-01,2025-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,355259526.0,DKK,consolidated,offentliggorelse2025.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2025,,2025-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,668849186.0,DKK,consolidated,offentliggorelse2025.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2025,,2025-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,63249560.0,DKK,consolidated,offentliggorelse2025.xml
 FC_Nordsjælland,FC Nordsjælland,24257703,2025,,2025-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,605599626.0,DKK,consolidated,offentliggorelse2025.xml
@@ -1608,6 +1636,7 @@ Midtjylland,FC Midtjylland,31576156,2013,2012-07-01,2013-06-30,cash_flow,cash_fl
 Midtjylland,FC Midtjylland,31576156,2013,2012-07-01,2013-06-30,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-8665000.0,DKK,consolidated,X-70121489-20141204_221519_2014.xml
 Midtjylland,FC Midtjylland,31576156,2013,2012-07-01,2013-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,4355000.0,DKK,consolidated,X-70121489-20141204_221519_2014.xml
 Midtjylland,FC Midtjylland,31576156,2013,2012-07-01,2013-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,440000.0,DKK,consolidated,X-70121489-20141204_221519_2014.xml
+Midtjylland,FC Midtjylland,31576156,2013,2012-07-01,2013-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,38010000.0,DKK,consolidated,X-70121489-20141204_221519_2014.xml
 Midtjylland,FC Midtjylland,31576156,2013,,2013-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,60117000.0,DKK,consolidated,X-70121489-20141204_221519_2014.xml
 Midtjylland,FC Midtjylland,31576156,2013,,2013-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,35066000.0,DKK,consolidated,X-70121489-20141204_221519_2014.xml
 Midtjylland,FC Midtjylland,31576156,2013,,2013-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,25051000.0,DKK,consolidated,X-70121489-20141204_221519_2014.xml
@@ -1646,6 +1675,7 @@ Midtjylland,FC Midtjylland,31576156,2014,2013-07-01,2014-06-30,cash_flow,cash_fl
 Midtjylland,FC Midtjylland,31576156,2014,2013-07-01,2014-06-30,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-6487000.0,DKK,consolidated,X-70121489-20141204_221519_2014.xml
 Midtjylland,FC Midtjylland,31576156,2014,2013-07-01,2014-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,8232000.0,DKK,consolidated,X-70121489-20141204_221519_2014.xml
 Midtjylland,FC Midtjylland,31576156,2014,2013-07-01,2014-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,2052000.0,DKK,consolidated,X-70121489-20141204_221519_2014.xml
+Midtjylland,FC Midtjylland,31576156,2014,2013-07-01,2014-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,19682000.0,DKK,consolidated,X-70121489-20141204_221519_2014.xml
 Midtjylland,FC Midtjylland,31576156,2014,,2014-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,47575000.0,DKK,consolidated,X-70121489-20141204_221519_2014.xml
 Midtjylland,FC Midtjylland,31576156,2014,,2014-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,33980000.0,DKK,consolidated,X-70121489-20141204_221519_2014.xml
 Midtjylland,FC Midtjylland,31576156,2014,,2014-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,13595000.0,DKK,consolidated,X-70121489-20141204_221519_2014.xml
@@ -1683,6 +1713,7 @@ Midtjylland,FC Midtjylland,31576156,2015,2014-07-01,2015-06-30,cash_flow,cash_fl
 Midtjylland,FC Midtjylland,31576156,2015,2014-07-01,2015-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,97419000.0,DKK,consolidated,offentliggorelse2015.xml
 Midtjylland,FC Midtjylland,31576156,2015,2014-07-01,2015-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,43285000.0,DKK,consolidated,offentliggorelse2015.xml
 Midtjylland,FC Midtjylland,31576156,2015,2014-07-01,2015-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,11698000.0,DKK,consolidated,offentliggorelse2015.xml
+Midtjylland,FC Midtjylland,31576156,2015,2014-07-01,2015-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,7958000.0,DKK,consolidated,offentliggorelse2015.xml
 Midtjylland,FC Midtjylland,31576156,2015,,2015-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,114021000.0,DKK,consolidated,offentliggorelse2015.xml
 Midtjylland,FC Midtjylland,31576156,2015,,2015-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,95833000.0,DKK,consolidated,offentliggorelse2015.xml
 Midtjylland,FC Midtjylland,31576156,2015,,2015-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,18188000.0,DKK,consolidated,offentliggorelse2015.xml
@@ -1721,6 +1752,7 @@ Midtjylland,FC Midtjylland,31576156,2016,2015-07-01,2016-06-30,cash_flow,cash_fl
 Midtjylland,FC Midtjylland,31576156,2016,2015-07-01,2016-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,19399000.0,DKK,consolidated,offentliggorelse2016.xml
 Midtjylland,FC Midtjylland,31576156,2016,2015-07-01,2016-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,26383000.0,DKK,consolidated,offentliggorelse2016.xml
 Midtjylland,FC Midtjylland,31576156,2016,2015-07-01,2016-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,2445000.0,DKK,consolidated,offentliggorelse2016.xml
+Midtjylland,FC Midtjylland,31576156,2016,2015-07-01,2016-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,26928000.0,DKK,consolidated,offentliggorelse2016.xml
 Midtjylland,FC Midtjylland,31576156,2016,,2016-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,97849000.0,DKK,consolidated,offentliggorelse2016.xml
 Midtjylland,FC Midtjylland,31576156,2016,,2016-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,85761000.0,DKK,consolidated,offentliggorelse2016.xml
 Midtjylland,FC Midtjylland,31576156,2016,,2016-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,12088000.0,DKK,consolidated,offentliggorelse2016.xml
@@ -1759,6 +1791,7 @@ Midtjylland,FC Midtjylland,31576156,2017,2016-07-01,2017-06-30,cash_flow,cash_fl
 Midtjylland,FC Midtjylland,31576156,2017,2016-07-01,2017-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,486000.0,DKK,consolidated,offentliggorelse2017.xml
 Midtjylland,FC Midtjylland,31576156,2017,2016-07-01,2017-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,32381000.0,DKK,consolidated,offentliggorelse2017.xml
 Midtjylland,FC Midtjylland,31576156,2017,2016-07-01,2017-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,2178000.0,DKK,consolidated,offentliggorelse2017.xml
+Midtjylland,FC Midtjylland,31576156,2017,2016-07-01,2017-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,65966000.0,DKK,consolidated,offentliggorelse2017.xml
 Midtjylland,FC Midtjylland,31576156,2017,,2017-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,95535000.0,DKK,consolidated,offentliggorelse2017.xml
 Midtjylland,FC Midtjylland,31576156,2017,,2017-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,67925000.0,DKK,consolidated,offentliggorelse2017.xml
 Midtjylland,FC Midtjylland,31576156,2017,,2017-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,27610000.0,DKK,consolidated,offentliggorelse2017.xml
@@ -1797,6 +1830,7 @@ Midtjylland,FC Midtjylland,31576156,2018,2017-07-01,2018-06-30,cash_flow,cash_fl
 Midtjylland,FC Midtjylland,31576156,2018,2017-07-01,2018-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-14651000.0,DKK,consolidated,offentliggorelse2018.xml
 Midtjylland,FC Midtjylland,31576156,2018,2017-07-01,2018-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,25887000.0,DKK,consolidated,offentliggorelse2018.xml
 Midtjylland,FC Midtjylland,31576156,2018,2017-07-01,2018-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,1657000.0,DKK,consolidated,offentliggorelse2018.xml
+Midtjylland,FC Midtjylland,31576156,2018,2017-07-01,2018-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,39786000.0,DKK,consolidated,offentliggorelse2018.xml
 Midtjylland,FC Midtjylland,31576156,2018,,2018-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,190628000.0,DKK,consolidated,offentliggorelse2018.xml
 Midtjylland,FC Midtjylland,31576156,2018,,2018-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,74023000.0,DKK,consolidated,offentliggorelse2018.xml
 Midtjylland,FC Midtjylland,31576156,2018,,2018-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,116605000.0,DKK,consolidated,offentliggorelse2018.xml
@@ -1834,6 +1868,7 @@ Midtjylland,FC Midtjylland,31576156,2019,2018-07-01,2019-06-30,cash_flow,cash_fl
 Midtjylland,FC Midtjylland,31576156,2019,2018-07-01,2019-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-1210000.0,DKK,consolidated,offentliggorelse2019.xml
 Midtjylland,FC Midtjylland,31576156,2019,2018-07-01,2019-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,71502000.0,DKK,consolidated,offentliggorelse2019.xml
 Midtjylland,FC Midtjylland,31576156,2019,2018-07-01,2019-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,1053000.0,DKK,consolidated,offentliggorelse2019.xml
+Midtjylland,FC Midtjylland,31576156,2019,2018-07-01,2019-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,197486000.0,DKK,consolidated,offentliggorelse2019.xml
 Midtjylland,FC Midtjylland,31576156,2019,,2019-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,255538000.0,DKK,consolidated,offentliggorelse2019.xml
 Midtjylland,FC Midtjylland,31576156,2019,,2019-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,104226000.0,DKK,consolidated,offentliggorelse2019.xml
 Midtjylland,FC Midtjylland,31576156,2019,,2019-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,151312000.0,DKK,consolidated,offentliggorelse2019.xml
@@ -1872,6 +1907,7 @@ Midtjylland,FC Midtjylland,31576156,2020,2019-07-01,2020-06-30,cash_flow,cash_fl
 Midtjylland,FC Midtjylland,31576156,2020,2019-07-01,2020-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-621000.0,DKK,consolidated,offentliggorelse2020.xml
 Midtjylland,FC Midtjylland,31576156,2020,2019-07-01,2020-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,67895000.0,DKK,consolidated,offentliggorelse2020.xml
 Midtjylland,FC Midtjylland,31576156,2020,2019-07-01,2020-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,463000.0,DKK,consolidated,offentliggorelse2020.xml
+Midtjylland,FC Midtjylland,31576156,2020,2019-07-01,2020-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,118330000.0,DKK,consolidated,offentliggorelse2020.xml
 Midtjylland,FC Midtjylland,31576156,2020,,2020-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,235049000.0,DKK,consolidated,offentliggorelse2020.xml
 Midtjylland,FC Midtjylland,31576156,2020,,2020-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,118518000.0,DKK,consolidated,offentliggorelse2020.xml
 Midtjylland,FC Midtjylland,31576156,2020,,2020-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,116531000.0,DKK,consolidated,offentliggorelse2020.xml
@@ -1906,6 +1942,7 @@ Midtjylland,FC Midtjylland,31576156,2021,2020-07-01,2021-06-30,cash_flow,cash_fl
 Midtjylland,FC Midtjylland,31576156,2021,2020-07-01,2021-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,124580000.0,DKK,consolidated,2021.xml
 Midtjylland,FC Midtjylland,31576156,2021,2020-07-01,2021-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,8772000.0,DKK,consolidated,2021.xml
 Midtjylland,FC Midtjylland,31576156,2021,2020-07-01,2021-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,2923000.0,DKK,consolidated,2021.xml
+Midtjylland,FC Midtjylland,31576156,2021,2020-07-01,2021-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,40667000.0,DKK,consolidated,2021.xml
 Midtjylland,FC Midtjylland,31576156,2021,,2021-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,386636000.0,DKK,consolidated,2021.xml
 Midtjylland,FC Midtjylland,31576156,2021,,2021-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,118487000.0,DKK,consolidated,2021.xml
 Midtjylland,FC Midtjylland,31576156,2021,,2021-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,268149000.0,DKK,consolidated,2021.xml
@@ -1939,6 +1976,7 @@ Midtjylland,FC Midtjylland,31576156,2022,2021-07-01,2022-06-30,cash_flow,cash_fl
 Midtjylland,FC Midtjylland,31576156,2022,2021-07-01,2022-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-298000.0,DKK,consolidated,offentliggorelse2022.xml
 Midtjylland,FC Midtjylland,31576156,2022,2021-07-01,2022-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,95297000.0,DKK,consolidated,offentliggorelse2022.xml
 Midtjylland,FC Midtjylland,31576156,2022,2021-07-01,2022-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,31366000.0,DKK,consolidated,offentliggorelse2022.xml
+Midtjylland,FC Midtjylland,31576156,2022,2021-07-01,2022-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,51029000.0,DKK,consolidated,offentliggorelse2022.xml
 Midtjylland,FC Midtjylland,31576156,2022,,2022-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,449370000.0,DKK,consolidated,offentliggorelse2022.xml
 Midtjylland,FC Midtjylland,31576156,2022,,2022-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,166659000.0,DKK,consolidated,offentliggorelse2022.xml
 Midtjylland,FC Midtjylland,31576156,2022,,2022-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,282711000.0,DKK,consolidated,offentliggorelse2022.xml
@@ -1972,6 +2010,7 @@ Midtjylland,FC Midtjylland,31576156,2023,2022-07-01,2023-06-30,cash_flow,cash_fl
 Midtjylland,FC Midtjylland,31576156,2023,2022-07-01,2023-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,59000.0,DKK,consolidated,offentliggorelse2023.xml
 Midtjylland,FC Midtjylland,31576156,2023,2022-07-01,2023-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,106239000.0,DKK,consolidated,offentliggorelse2023.xml
 Midtjylland,FC Midtjylland,31576156,2023,2022-07-01,2023-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,100989000.0,DKK,consolidated,offentliggorelse2023.xml
+Midtjylland,FC Midtjylland,31576156,2023,2022-07-01,2023-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,151845000.0,DKK,consolidated,offentliggorelse2023.xml
 Midtjylland,FC Midtjylland,31576156,2023,,2023-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,568989000.0,DKK,consolidated,offentliggorelse2023.xml
 Midtjylland,FC Midtjylland,31576156,2023,,2023-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,274918000.0,DKK,consolidated,offentliggorelse2023.xml
 Midtjylland,FC Midtjylland,31576156,2023,,2023-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,294071000.0,DKK,consolidated,offentliggorelse2023.xml
@@ -2005,6 +2044,7 @@ Midtjylland,FC Midtjylland,31576156,2024,2023-07-01,2024-07-31,cash_flow,cash_fl
 Midtjylland,FC Midtjylland,31576156,2024,2023-07-01,2024-07-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,124457000.0,DKK,consolidated,offentliggorelse2024.xml
 Midtjylland,FC Midtjylland,31576156,2024,2023-07-01,2024-07-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,197591000.0,DKK,consolidated,offentliggorelse2024.xml
 Midtjylland,FC Midtjylland,31576156,2024,2023-07-01,2024-07-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,61821000.0,DKK,consolidated,offentliggorelse2024.xml
+Midtjylland,FC Midtjylland,31576156,2024,2023-07-01,2024-07-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,228592000.0,DKK,consolidated,offentliggorelse2024.xml
 Midtjylland,FC Midtjylland,31576156,2024,,2024-07-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,738784000.0,DKK,consolidated,offentliggorelse2024.xml
 Midtjylland,FC Midtjylland,31576156,2024,,2024-07-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,436757000.0,DKK,consolidated,offentliggorelse2024.xml
 Midtjylland,FC Midtjylland,31576156,2024,,2024-07-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,302027000.0,DKK,consolidated,offentliggorelse2024.xml
@@ -2037,6 +2077,7 @@ Midtjylland,FC Midtjylland,31576156,2025,2024-08-01,2025-07-31,cash_flow,cash_fl
 Midtjylland,FC Midtjylland,31576156,2025,2024-08-01,2025-07-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-7314000.0,DKK,consolidated,offentliggorelse2025.xml
 Midtjylland,FC Midtjylland,31576156,2025,2024-08-01,2025-07-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,132447000.0,DKK,consolidated,offentliggorelse2025.xml
 Midtjylland,FC Midtjylland,31576156,2025,2024-08-01,2025-07-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,11243000.0,DKK,consolidated,offentliggorelse2025.xml
+Midtjylland,FC Midtjylland,31576156,2025,2024-08-01,2025-07-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,225931000.0,DKK,consolidated,offentliggorelse2025.xml
 Midtjylland,FC Midtjylland,31576156,2025,,2025-07-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,645961000.0,DKK,consolidated,offentliggorelse2025.xml
 Midtjylland,FC Midtjylland,31576156,2025,,2025-07-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,374013000.0,DKK,consolidated,offentliggorelse2025.xml
 Midtjylland,FC Midtjylland,31576156,2025,,2025-07-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,271948000.0,DKK,consolidated,offentliggorelse2025.xml
@@ -2069,6 +2110,7 @@ Midtjylland,FC Midtjylland,31576156,2026,2025-08-01,2026-07-31,cash_flow,cash_fl
 Midtjylland,FC Midtjylland,31576156,2026,2025-08-01,2026-07-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,68721000.0,DKK,consolidated,offentliggorelse2026.xml
 Midtjylland,FC Midtjylland,31576156,2026,2025-08-01,2026-07-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,177820000.0,DKK,consolidated,offentliggorelse2026.xml
 Midtjylland,FC Midtjylland,31576156,2026,2025-08-01,2026-07-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,16370000.0,DKK,consolidated,offentliggorelse2026.xml
+Midtjylland,FC Midtjylland,31576156,2026,2025-08-01,2026-07-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,200529000.0,DKK,consolidated,offentliggorelse2026.xml
 Midtjylland,FC Midtjylland,31576156,2026,,2026-07-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,828002000.0,DKK,consolidated,offentliggorelse2026.xml
 Midtjylland,FC Midtjylland,31576156,2026,,2026-07-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,475970000.0,DKK,consolidated,offentliggorelse2026.xml
 Midtjylland,FC Midtjylland,31576156,2026,,2026-07-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,352032000.0,DKK,consolidated,offentliggorelse2026.xml
@@ -2100,6 +2142,7 @@ OB,Odense Boldklub,71172112,2013,2013-01-01,2013-12-31,cash_flow,cash_flow_finan
 OB,Odense Boldklub,71172112,2013,2013-01-01,2013-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,369000.0,DKK,consolidated,offentliggorelse2014.xml
 OB,Odense Boldklub,71172112,2013,2013-01-01,2013-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,5418000.0,DKK,consolidated,offentliggorelse2014.xml
 OB,Odense Boldklub,71172112,2013,2013-01-01,2013-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,1720000.0,DKK,consolidated,offentliggorelse2014.xml
+OB,Odense Boldklub,71172112,2013,2013-01-01,2013-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,739000.0,DKK,consolidated,offentliggorelse2014.xml
 OB,Odense Boldklub,71172112,2013,,2013-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,336491000.0,DKK,consolidated,offentliggorelse2014.xml
 OB,Odense Boldklub,71172112,2013,,2013-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,302227000.0,DKK,consolidated,offentliggorelse2014.xml
 OB,Odense Boldklub,71172112,2013,,2013-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,34264000.0,DKK,consolidated,offentliggorelse2014.xml
@@ -2130,6 +2173,7 @@ OB,Odense Boldklub,71172112,2014,2014-01-01,2014-12-31,cash_flow,cash_flow_finan
 OB,Odense Boldklub,71172112,2014,2014-01-01,2014-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-3470000.0,DKK,consolidated,offentliggorelse2014.xml
 OB,Odense Boldklub,71172112,2014,2014-01-01,2014-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,3393000.0,DKK,consolidated,offentliggorelse2014.xml
 OB,Odense Boldklub,71172112,2014,2014-01-01,2014-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,6744000.0,DKK,consolidated,offentliggorelse2014.xml
+OB,Odense Boldklub,71172112,2014,2014-01-01,2014-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,1867000.0,DKK,consolidated,offentliggorelse2014.xml
 OB,Odense Boldklub,71172112,2014,,2014-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,345958000.0,DKK,consolidated,offentliggorelse2014.xml
 OB,Odense Boldklub,71172112,2014,,2014-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,301659000.0,DKK,consolidated,offentliggorelse2014.xml
 OB,Odense Boldklub,71172112,2014,,2014-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,44299000.0,DKK,consolidated,offentliggorelse2014.xml
@@ -2160,6 +2204,7 @@ OB,Odense Boldklub,71172112,2015,2015-01-01,2015-12-31,cash_flow,cash_flow_finan
 OB,Odense Boldklub,71172112,2015,2015-01-01,2015-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,5446000.0,DKK,consolidated,offentliggorelse2015.xml
 OB,Odense Boldklub,71172112,2015,2015-01-01,2015-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,9257000.0,DKK,consolidated,offentliggorelse2015.xml
 OB,Odense Boldklub,71172112,2015,2015-01-01,2015-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,5433000.0,DKK,consolidated,offentliggorelse2015.xml
+OB,Odense Boldklub,71172112,2015,2015-01-01,2015-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,696000.0,DKK,consolidated,offentliggorelse2015.xml
 OB,Odense Boldklub,71172112,2015,,2015-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,322381000.0,DKK,consolidated,offentliggorelse2015.xml
 OB,Odense Boldklub,71172112,2015,,2015-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,297943000.0,DKK,consolidated,offentliggorelse2015.xml
 OB,Odense Boldklub,71172112,2015,,2015-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,24438000.0,DKK,consolidated,offentliggorelse2015.xml
@@ -2190,6 +2235,7 @@ OB,Odense Boldklub,71172112,2016,2016-01-01,2016-12-31,cash_flow,cash_flow_finan
 OB,Odense Boldklub,71172112,2016,2016-01-01,2016-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-9330000.0,DKK,consolidated,offentliggorelse2016.xml
 OB,Odense Boldklub,71172112,2016,2016-01-01,2016-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,4861000.0,DKK,consolidated,offentliggorelse2016.xml
 OB,Odense Boldklub,71172112,2016,2016-01-01,2016-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,5384000.0,DKK,consolidated,offentliggorelse2016.xml
+OB,Odense Boldklub,71172112,2016,2016-01-01,2016-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,875000.0,DKK,consolidated,offentliggorelse2016.xml
 OB,Odense Boldklub,71172112,2016,,2016-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,346908000.0,DKK,consolidated,offentliggorelse2016.xml
 OB,Odense Boldklub,71172112,2016,,2016-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,307604000.0,DKK,consolidated,offentliggorelse2016.xml
 OB,Odense Boldklub,71172112,2016,,2016-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,39304000.0,DKK,consolidated,offentliggorelse2016.xml
@@ -2220,6 +2266,7 @@ OB,Odense Boldklub,71172112,2017,2017-01-01,2017-12-31,cash_flow,cash_flow_finan
 OB,Odense Boldklub,71172112,2017,2017-01-01,2017-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,380000.0,DKK,consolidated,offentliggorelse2017.xml
 OB,Odense Boldklub,71172112,2017,2017-01-01,2017-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,6407000.0,DKK,consolidated,offentliggorelse2017.xml
 OB,Odense Boldklub,71172112,2017,2017-01-01,2017-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,4581000.0,DKK,consolidated,offentliggorelse2017.xml
+OB,Odense Boldklub,71172112,2017,2017-01-01,2017-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,1357000.0,DKK,consolidated,offentliggorelse2017.xml
 OB,Odense Boldklub,71172112,2017,,2017-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,336146000.0,DKK,consolidated,offentliggorelse2017.xml
 OB,Odense Boldklub,71172112,2017,,2017-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,293677000.0,DKK,consolidated,offentliggorelse2017.xml
 OB,Odense Boldklub,71172112,2017,,2017-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,42469000.0,DKK,consolidated,offentliggorelse2017.xml
@@ -2250,6 +2297,7 @@ OB,Odense Boldklub,71172112,2018,2018-01-01,2018-12-31,cash_flow,cash_flow_finan
 OB,Odense Boldklub,71172112,2018,2018-01-01,2018-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,6279000.0,DKK,consolidated,offentliggorelse2018.xml
 OB,Odense Boldklub,71172112,2018,2018-01-01,2018-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,11645000.0,DKK,consolidated,offentliggorelse2018.xml
 OB,Odense Boldklub,71172112,2018,2018-01-01,2018-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,6478000.0,DKK,consolidated,offentliggorelse2018.xml
+OB,Odense Boldklub,71172112,2018,2018-01-01,2018-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,763000.0,DKK,consolidated,offentliggorelse2018.xml
 OB,Odense Boldklub,71172112,2018,,2018-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,325252000.0,DKK,consolidated,offentliggorelse2018.xml
 OB,Odense Boldklub,71172112,2018,,2018-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,294802000.0,DKK,consolidated,offentliggorelse2018.xml
 OB,Odense Boldklub,71172112,2018,,2018-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,30450000.0,DKK,consolidated,offentliggorelse2018.xml
@@ -2280,6 +2328,7 @@ OB,Odense Boldklub,71172112,2019,2019-01-01,2019-12-31,cash_flow,cash_flow_finan
 OB,Odense Boldklub,71172112,2019,2019-01-01,2019-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,2459000.0,DKK,consolidated,offentliggorelse2019.xml
 OB,Odense Boldklub,71172112,2019,2019-01-01,2019-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,9697000.0,DKK,consolidated,offentliggorelse2019.xml
 OB,Odense Boldklub,71172112,2019,2019-01-01,2019-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,60642000.0,DKK,consolidated,offentliggorelse2019.xml
+OB,Odense Boldklub,71172112,2019,2019-01-01,2019-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,2040000.0,DKK,consolidated,offentliggorelse2019.xml
 OB,Odense Boldklub,71172112,2019,,2019-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,460857000.0,DKK,consolidated,offentliggorelse2019.xml
 OB,Odense Boldklub,71172112,2019,,2019-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,430932000.0,DKK,consolidated,offentliggorelse2019.xml
 OB,Odense Boldklub,71172112,2019,,2019-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,29925000.0,DKK,consolidated,offentliggorelse2019.xml
@@ -2310,6 +2359,7 @@ OB,Odense Boldklub,71172112,2020,2020-01-01,2020-12-31,cash_flow,cash_flow_finan
 OB,Odense Boldklub,71172112,2020,2020-01-01,2020-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-6119000.0,DKK,consolidated,offentliggorelse2020.xml
 OB,Odense Boldklub,71172112,2020,2020-01-01,2020-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,11303000.0,DKK,consolidated,offentliggorelse2020.xml
 OB,Odense Boldklub,71172112,2020,2020-01-01,2020-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,11750000.0,DKK,consolidated,offentliggorelse2020.xml
+OB,Odense Boldklub,71172112,2020,2020-01-01,2020-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,2634000.0,DKK,consolidated,offentliggorelse2020.xml
 OB,Odense Boldklub,71172112,2020,,2020-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,466161000.0,DKK,consolidated,offentliggorelse2020.xml
 OB,Odense Boldklub,71172112,2020,,2020-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,425218000.0,DKK,consolidated,offentliggorelse2020.xml
 OB,Odense Boldklub,71172112,2020,,2020-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,40942000.0,DKK,consolidated,offentliggorelse2020.xml
@@ -2342,6 +2392,7 @@ OB,Odense Boldklub,71172112,2021,2021-01-01,2021-12-31,cash_flow,cash_flow_finan
 OB,Odense Boldklub,71172112,2021,2021-01-01,2021-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,22300000.0,DKK,consolidated,offentliggorelse2021.xml
 OB,Odense Boldklub,71172112,2021,2021-01-01,2021-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,3014000.0,DKK,consolidated,offentliggorelse2021.xml
 OB,Odense Boldklub,71172112,2021,2021-01-01,2021-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,3902000.0,DKK,consolidated,offentliggorelse2021.xml
+OB,Odense Boldklub,71172112,2021,2021-01-01,2021-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,622000.0,DKK,consolidated,offentliggorelse2021.xml
 OB,Odense Boldklub,71172112,2021,,2021-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,628935000.0,DKK,consolidated,offentliggorelse2021.xml
 OB,Odense Boldklub,71172112,2021,,2021-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,586970000.0,DKK,consolidated,offentliggorelse2021.xml
 OB,Odense Boldklub,71172112,2021,,2021-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,41964000.0,DKK,consolidated,offentliggorelse2021.xml
@@ -2375,6 +2426,7 @@ OB,Odense Boldklub,71172112,2022,2022-01-01,2022-12-31,cash_flow,cash_flow_finan
 OB,Odense Boldklub,71172112,2022,2022-01-01,2022-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,3436000.0,DKK,consolidated,offentliggorelse2022.xml
 OB,Odense Boldklub,71172112,2022,2022-01-01,2022-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,14329000.0,DKK,consolidated,offentliggorelse2022.xml
 OB,Odense Boldklub,71172112,2022,2022-01-01,2022-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,11900000.0,DKK,consolidated,offentliggorelse2022.xml
+OB,Odense Boldklub,71172112,2022,2022-01-01,2022-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,1404000.0,DKK,consolidated,offentliggorelse2022.xml
 OB,Odense Boldklub,71172112,2022,,2022-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,683639000.0,DKK,consolidated,offentliggorelse2022.xml
 OB,Odense Boldklub,71172112,2022,,2022-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,593221000.0,DKK,consolidated,offentliggorelse2022.xml
 OB,Odense Boldklub,71172112,2022,,2022-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,90418000.0,DKK,consolidated,offentliggorelse2022.xml
@@ -2408,6 +2460,7 @@ OB,Odense Boldklub,71172112,2023,2023-01-01,2023-12-31,cash_flow,cash_flow_finan
 OB,Odense Boldklub,71172112,2023,2023-01-01,2023-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-5411000.0,DKK,consolidated,offentliggorelse2023.xml
 OB,Odense Boldklub,71172112,2023,2023-01-01,2023-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,20306000.0,DKK,consolidated,offentliggorelse2023.xml
 OB,Odense Boldklub,71172112,2023,2023-01-01,2023-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,113844000.0,DKK,consolidated,offentliggorelse2023.xml
+OB,Odense Boldklub,71172112,2023,2023-01-01,2023-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,4676000.0,DKK,consolidated,offentliggorelse2023.xml
 OB,Odense Boldklub,71172112,2023,,2023-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,785801000.0,DKK,consolidated,offentliggorelse2023.xml
 OB,Odense Boldklub,71172112,2023,,2023-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,689977000.0,DKK,consolidated,offentliggorelse2023.xml
 OB,Odense Boldklub,71172112,2023,,2023-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,95824000.0,DKK,consolidated,offentliggorelse2023.xml
@@ -2441,6 +2494,7 @@ OB,Odense Boldklub,71172112,2024,2024-01-01,2024-12-31,cash_flow,cash_flow_finan
 OB,Odense Boldklub,71172112,2024,2024-01-01,2024-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,1904000.0,DKK,consolidated,offentliggorelse20243.xml
 OB,Odense Boldklub,71172112,2024,2024-01-01,2024-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,24700000.0,DKK,consolidated,offentliggorelse20243.xml
 OB,Odense Boldklub,71172112,2024,2024-01-01,2024-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,60272000.0,DKK,consolidated,offentliggorelse20243.xml
+OB,Odense Boldklub,71172112,2024,2024-01-01,2024-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,12336000.0,DKK,consolidated,offentliggorelse20243.xml
 OB,Odense Boldklub,71172112,2024,,2024-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,801144000.0,DKK,consolidated,offentliggorelse20243.xml
 OB,Odense Boldklub,71172112,2024,,2024-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,730737000.0,DKK,consolidated,offentliggorelse20243.xml
 OB,Odense Boldklub,71172112,2024,,2024-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,70407000.0,DKK,consolidated,offentliggorelse20243.xml
@@ -2474,6 +2528,7 @@ OB,Odense Boldklub,71172112,2025,2025-01-01,2025-12-31,cash_flow,cash_flow_finan
 OB,Odense Boldklub,71172112,2025,2025-01-01,2025-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,2501000.0,DKK,consolidated,offentliggorelse2025.xml
 OB,Odense Boldklub,71172112,2025,2025-01-01,2025-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,21624000.0,DKK,consolidated,offentliggorelse2025.xml
 OB,Odense Boldklub,71172112,2025,2025-01-01,2025-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,13640000.0,DKK,consolidated,offentliggorelse2025.xml
+OB,Odense Boldklub,71172112,2025,2025-01-01,2025-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,970000.0,DKK,consolidated,offentliggorelse2025.xml
 OB,Odense Boldklub,71172112,2025,,2025-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,993599000.0,DKK,consolidated,offentliggorelse2025.xml
 OB,Odense Boldklub,71172112,2025,,2025-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,905243000.0,DKK,consolidated,offentliggorelse2025.xml
 OB,Odense Boldklub,71172112,2025,,2025-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,88357000.0,DKK,consolidated,offentliggorelse2025.xml
@@ -2508,6 +2563,7 @@ Randers,Randers FC,83940816,2011,2010-07-01,2011-06-30,cash_flow,cash_flow_inves
 Randers,Randers FC,83940816,2011,2010-07-01,2011-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,17159000.0,DKK,consolidated,X-22D964D8-20131031_134850_2013.xml
 Randers,Randers FC,83940816,2011,2010-07-01,2011-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,2301000.0,DKK,consolidated,X-22D964D8-20131031_134850_2013.xml
 Randers,Randers FC,83940816,2011,2010-07-01,2011-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,460000.0,DKK,consolidated,X-22D964D8-20131031_134850_2013.xml
+Randers,Randers FC,83940816,2011,2010-07-01,2011-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,0.0,DKK,consolidated,X-22D964D8-20131031_134850_2013.xml
 Randers,Randers FC,83940816,2011,,2011-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,31964000.0,DKK,consolidated,X-22D964D8-20131031_134850_2013.xml
 Randers,Randers FC,83940816,2011,,2011-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,17001000.0,DKK,consolidated,X-22D964D8-20131031_134850_2013.xml
 Randers,Randers FC,83940816,2011,,2011-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,14963000.0,DKK,consolidated,X-22D964D8-20131031_134850_2013.xml
@@ -2541,6 +2597,7 @@ Randers,Randers FC,83940816,2012,2011-07-01,2012-06-30,cash_flow,cash_flow_inves
 Randers,Randers FC,83940816,2012,2011-07-01,2012-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,0.0,DKK,consolidated,X-22D964D8-20131031_134850_2013.xml
 Randers,Randers FC,83940816,2012,2011-07-01,2012-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,2442623.0,DKK,consolidated,X-22D964D8-20131031_134850_2013.xml
 Randers,Randers FC,83940816,2012,2011-07-01,2012-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,338612.0,DKK,consolidated,X-22D964D8-20131031_134850_2013.xml
+Randers,Randers FC,83940816,2012,2011-07-01,2012-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,0.0,DKK,consolidated,X-22D964D8-20131031_134850_2013.xml
 Randers,Randers FC,83940816,2012,,2012-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,40525997.0,DKK,consolidated,X-22D964D8-20131031_134850_2013.xml
 Randers,Randers FC,83940816,2012,,2012-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,16480284.0,DKK,consolidated,X-22D964D8-20131031_134850_2013.xml
 Randers,Randers FC,83940816,2012,,2012-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,24045713.0,DKK,consolidated,X-22D964D8-20131031_134850_2013.xml
@@ -3269,6 +3326,7 @@ aab,AaB,10998530,2021,2021-01-01,2021-12-31,cash_flow,cash_flow_financing,Penges
 aab,AaB,10998530,2021,2021-01-01,2021-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-3633000.0,DKK,consolidated,offentliggorelse2021.xml
 aab,AaB,10998530,2021,2021-01-01,2021-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,10289000.0,DKK,consolidated,offentliggorelse2021.xml
 aab,AaB,10998530,2021,2021-01-01,2021-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,3591000.0,DKK,consolidated,offentliggorelse2021.xml
+aab,AaB,10998530,2021,2021-01-01,2021-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,18153000.0,DKK,consolidated,offentliggorelse2022.xml
 aab,AaB,10998530,2021,,2021-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,138908000.0,DKK,consolidated,offentliggorelse2021.xml
 aab,AaB,10998530,2021,,2021-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,61384000.0,DKK,consolidated,offentliggorelse2021.xml
 aab,AaB,10998530,2021,,2021-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,77524000.0,DKK,consolidated,offentliggorelse2021.xml
@@ -3300,6 +3358,7 @@ aab,AaB,10998530,2022,2022-01-01,2022-12-31,cash_flow,cash_flow_financing,Penges
 aab,AaB,10998530,2022,2022-01-01,2022-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-19878000.0,DKK,consolidated,offentliggorelse2022.xml
 aab,AaB,10998530,2022,2022-01-01,2022-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,11965000.0,DKK,consolidated,offentliggorelse2022.xml
 aab,AaB,10998530,2022,2022-01-01,2022-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,1043000.0,DKK,consolidated,offentliggorelse2022.xml
+aab,AaB,10998530,2022,2022-01-01,2022-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,16050000.0,DKK,consolidated,offentliggorelse2022.xml
 aab,AaB,10998530,2022,,2022-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,133883000.0,DKK,consolidated,offentliggorelse2022.xml
 aab,AaB,10998530,2022,,2022-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,70302000.0,DKK,consolidated,offentliggorelse2022.xml
 aab,AaB,10998530,2022,,2022-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,63581000.0,DKK,consolidated,offentliggorelse2022.xml
@@ -3331,6 +3390,7 @@ aab,AaB,10998530,2023,2023-01-01,2023-12-31,cash_flow,cash_flow_financing,Penges
 aab,AaB,10998530,2023,2023-01-01,2023-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,21222000.0,DKK,consolidated,offentliggorelse2023.xml
 aab,AaB,10998530,2023,2023-01-01,2023-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,15076000.0,DKK,consolidated,offentliggorelse2023.xml
 aab,AaB,10998530,2023,2023-01-01,2023-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,462000.0,DKK,consolidated,offentliggorelse2023.xml
+aab,AaB,10998530,2023,2023-01-01,2023-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,21311000.0,DKK,consolidated,offentliggorelse2023.xml
 aab,AaB,10998530,2023,,2023-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,128789000.0,DKK,consolidated,offentliggorelse2023.xml
 aab,AaB,10998530,2023,,2023-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,56345000.0,DKK,consolidated,offentliggorelse2023.xml
 aab,AaB,10998530,2023,,2023-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,72444000.0,DKK,consolidated,offentliggorelse2023.xml
@@ -3362,6 +3422,7 @@ aab,AaB,10998530,2024,2024-01-01,2024-12-31,cash_flow,cash_flow_financing,Penges
 aab,AaB,10998530,2024,2024-01-01,2024-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,12159000.0,DKK,consolidated,offentliggorelse2024.xml
 aab,AaB,10998530,2024,2024-01-01,2024-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,10029000.0,DKK,consolidated,offentliggorelse2024.xml
 aab,AaB,10998530,2024,2024-01-01,2024-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,1068000.0,DKK,consolidated,offentliggorelse2024.xml
+aab,AaB,10998530,2024,2024-01-01,2024-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,30052000.0,DKK,consolidated,offentliggorelse2024.xml
 aab,AaB,10998530,2024,,2024-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,117817000.0,DKK,consolidated,offentliggorelse2024.xml
 aab,AaB,10998530,2024,,2024-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,51644000.0,DKK,consolidated,offentliggorelse2024.xml
 aab,AaB,10998530,2024,,2024-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,66173000.0,DKK,consolidated,offentliggorelse2024.xml
@@ -3391,6 +3452,7 @@ aab,AaB,10998530,2025,2025-01-01,2025-12-31,cash_flow,cash_flow_financing,Penges
 aab,AaB,10998530,2025,2025-01-01,2025-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-11150000.0,DKK,consolidated,offentliggorelse2025.zip!Aab-2025-12-31-da/reports/Aab-2025-12-31-da.xhtml
 aab,AaB,10998530,2025,2025-01-01,2025-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,7590000.0,DKK,consolidated,offentliggorelse2025.zip!Aab-2025-12-31-da/reports/Aab-2025-12-31-da.xhtml
 aab,AaB,10998530,2025,2025-01-01,2025-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,35000.0,DKK,consolidated,offentliggorelse2025.zip!Aab-2025-12-31-da/reports/Aab-2025-12-31-da.xhtml
+aab,AaB,10998530,2025,2025-01-01,2025-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,45542000.0,DKK,consolidated,offentliggorelse2025.zip!Aab-2025-12-31-da/reports/Aab-2025-12-31-da.xhtml
 aab,AaB,10998530,2025,,2025-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,122141000.0,DKK,consolidated,offentliggorelse2025.zip!Aab-2025-12-31-da/reports/Aab-2025-12-31-da.xhtml
 aab,AaB,10998530,2025,,2025-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,60764000.0,DKK,consolidated,offentliggorelse2025.zip!Aab-2025-12-31-da/reports/Aab-2025-12-31-da.xhtml
 aab,AaB,10998530,2025,,2025-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,61377000.0,DKK,consolidated,offentliggorelse2025.zip!Aab-2025-12-31-da/reports/Aab-2025-12-31-da.xhtml
@@ -4092,6 +4154,7 @@ achorsens,AC Horsens,89943728,2014,2014-01-01,2014-12-31,cash_flow,cash_flow_fin
 achorsens,AC Horsens,89943728,2014,2014-01-01,2014-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-5075584.0,DKK,consolidated,offentliggorelse2014.xml
 achorsens,AC Horsens,89943728,2014,2014-01-01,2014-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,961000.0,DKK,consolidated,offentliggorelse2015.xml
 achorsens,AC Horsens,89943728,2014,2014-01-01,2014-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,0.0,DKK,consolidated,offentliggorelse2015.xml
+achorsens,AC Horsens,89943728,2014,2014-01-01,2014-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,2018000.0,DKK,consolidated,offentliggorelse2015.xml
 achorsens,AC Horsens,89943728,2014,,2014-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,15169845.0,DKK,consolidated,offentliggorelse2014.xml
 achorsens,AC Horsens,89943728,2014,,2014-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,1776001.0,DKK,consolidated,offentliggorelse2014.xml
 achorsens,AC Horsens,89943728,2014,,2014-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,13393844.0,DKK,consolidated,offentliggorelse2014.xml
@@ -4131,6 +4194,7 @@ achorsens,AC Horsens,89943728,2015,2015-01-01,2015-12-31,cash_flow,cash_flow_inv
 achorsens,AC Horsens,89943728,2015,2015-01-01,2015-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-30000.0,DKK,consolidated,offentliggorelse2015.xml
 achorsens,AC Horsens,89943728,2015,2015-01-01,2015-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,790861.0,DKK,consolidated,offentliggorelse2015.xml
 achorsens,AC Horsens,89943728,2015,2015-01-01,2015-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,1778712.0,DKK,consolidated,offentliggorelse2015.xml
+achorsens,AC Horsens,89943728,2015,2015-01-01,2015-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,4323400.0,DKK,consolidated,offentliggorelse2015.xml
 achorsens,AC Horsens,89943728,2015,,2015-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,13770365.0,DKK,consolidated,offentliggorelse2015.xml
 achorsens,AC Horsens,89943728,2015,,2015-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,2303687.0,DKK,consolidated,offentliggorelse2015.xml
 achorsens,AC Horsens,89943728,2015,,2015-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,11466678.0,DKK,consolidated,offentliggorelse2015.xml
@@ -4169,6 +4233,7 @@ achorsens,AC Horsens,89943728,2016,2016-01-01,2016-12-31,cash_flow,cash_flow_inv
 achorsens,AC Horsens,89943728,2016,2016-01-01,2016-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,2127375.0,DKK,consolidated,offentliggorelse2016.xml
 achorsens,AC Horsens,89943728,2016,2016-01-01,2016-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,1671002.0,DKK,consolidated,offentliggorelse2016.xml
 achorsens,AC Horsens,89943728,2016,2016-01-01,2016-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,171743.0,DKK,consolidated,offentliggorelse2016.xml
+achorsens,AC Horsens,89943728,2016,2016-01-01,2016-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,173690.0,DKK,consolidated,offentliggorelse2016.xml
 achorsens,AC Horsens,89943728,2016,,2016-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,16827881.0,DKK,consolidated,offentliggorelse2016.xml
 achorsens,AC Horsens,89943728,2016,,2016-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,2442172.0,DKK,consolidated,offentliggorelse2016.xml
 achorsens,AC Horsens,89943728,2016,,2016-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,14385709.0,DKK,consolidated,offentliggorelse2016.xml
@@ -4207,6 +4272,7 @@ achorsens,AC Horsens,89943728,2017,2017-01-01,2017-12-31,cash_flow,cash_flow_inv
 achorsens,AC Horsens,89943728,2017,2017-01-01,2017-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,0.0,DKK,consolidated,offentliggorelse2017.xml
 achorsens,AC Horsens,89943728,2017,2017-01-01,2017-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,2198037.0,DKK,consolidated,offentliggorelse2017.xml
 achorsens,AC Horsens,89943728,2017,2017-01-01,2017-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,101968.0,DKK,consolidated,offentliggorelse2017.xml
+achorsens,AC Horsens,89943728,2017,2017-01-01,2017-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,2547361.0,DKK,consolidated,offentliggorelse2017.xml
 achorsens,AC Horsens,89943728,2017,,2017-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,17179792.0,DKK,consolidated,offentliggorelse2017.xml
 achorsens,AC Horsens,89943728,2017,,2017-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,2586436.0,DKK,consolidated,offentliggorelse2017.xml
 achorsens,AC Horsens,89943728,2017,,2017-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,14593356.0,DKK,consolidated,offentliggorelse2017.xml
@@ -4245,6 +4311,7 @@ achorsens,AC Horsens,89943728,2018,2018-01-01,2018-12-31,cash_flow,cash_flow_inv
 achorsens,AC Horsens,89943728,2018,2018-01-01,2018-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,338590.0,DKK,consolidated,offentliggorelse2018.xml
 achorsens,AC Horsens,89943728,2018,2018-01-01,2018-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,9945310.0,DKK,consolidated,offentliggorelse2018.xml
 achorsens,AC Horsens,89943728,2018,2018-01-01,2018-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,912413.0,DKK,consolidated,offentliggorelse2018.xml
+achorsens,AC Horsens,89943728,2018,2018-01-01,2018-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,9890423.0,DKK,consolidated,offentliggorelse2018.xml
 achorsens,AC Horsens,89943728,2018,,2018-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,39908336.0,DKK,consolidated,offentliggorelse2018.xml
 achorsens,AC Horsens,89943728,2018,,2018-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,11409121.0,DKK,consolidated,offentliggorelse2018.xml
 achorsens,AC Horsens,89943728,2018,,2018-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,28499215.0,DKK,consolidated,offentliggorelse2018.xml
@@ -4283,6 +4350,7 @@ achorsens,AC Horsens,89943728,2019,2019-01-01,2019-12-31,cash_flow,cash_flow_inv
 achorsens,AC Horsens,89943728,2019,2019-01-01,2019-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,1071939.0,DKK,consolidated,offentliggorelse2019.xml
 achorsens,AC Horsens,89943728,2019,2019-01-01,2019-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,6414320.0,DKK,consolidated,offentliggorelse2019.xml
 achorsens,AC Horsens,89943728,2019,2019-01-01,2019-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,1937483.0,DKK,consolidated,offentliggorelse2019.xml
+achorsens,AC Horsens,89943728,2019,2019-01-01,2019-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,12334941.0,DKK,consolidated,offentliggorelse2019.xml
 achorsens,AC Horsens,89943728,2019,,2019-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,33641291.0,DKK,consolidated,offentliggorelse2019.xml
 achorsens,AC Horsens,89943728,2019,,2019-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,7124583.0,DKK,consolidated,offentliggorelse2019.xml
 achorsens,AC Horsens,89943728,2019,,2019-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,26516708.0,DKK,consolidated,offentliggorelse2019.xml
@@ -4320,6 +4388,7 @@ achorsens,AC Horsens,89943728,2020,2020-01-01,2020-12-31,cash_flow,cash_flow_inv
 achorsens,AC Horsens,89943728,2020,2020-01-01,2020-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-1250594.0,DKK,consolidated,offentliggorelse2020.xml
 achorsens,AC Horsens,89943728,2020,2020-01-01,2020-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,2937222.0,DKK,consolidated,offentliggorelse2020.xml
 achorsens,AC Horsens,89943728,2020,2020-01-01,2020-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,396006.0,DKK,consolidated,offentliggorelse2020.xml
+achorsens,AC Horsens,89943728,2020,2020-01-01,2020-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,13324563.0,DKK,consolidated,offentliggorelse2020.xml
 achorsens,AC Horsens,89943728,2020,,2020-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,43675604.0,DKK,consolidated,offentliggorelse2020.xml
 achorsens,AC Horsens,89943728,2020,,2020-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,6775958.0,DKK,consolidated,offentliggorelse2020.xml
 achorsens,AC Horsens,89943728,2020,,2020-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,36899646.0,DKK,consolidated,offentliggorelse2020.xml
@@ -4357,6 +4426,7 @@ achorsens,AC Horsens,89943728,2021,2021-01-01,2021-12-31,cash_flow,cash_flow_inv
 achorsens,AC Horsens,89943728,2021,2021-01-01,2021-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,267817.0,DKK,consolidated,offentliggorelse2021.xml
 achorsens,AC Horsens,89943728,2021,2021-01-01,2021-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,1605045.0,DKK,consolidated,offentliggorelse2021.xml
 achorsens,AC Horsens,89943728,2021,2021-01-01,2021-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,1229146.0,DKK,consolidated,offentliggorelse2021.xml
+achorsens,AC Horsens,89943728,2021,2021-01-01,2021-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,10626095.0,DKK,consolidated,offentliggorelse2021.xml
 achorsens,AC Horsens,89943728,2021,,2021-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,41139154.0,DKK,consolidated,offentliggorelse2021.xml
 achorsens,AC Horsens,89943728,2021,,2021-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,6688579.0,DKK,consolidated,offentliggorelse2021.xml
 achorsens,AC Horsens,89943728,2021,,2021-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,34450575.0,DKK,consolidated,offentliggorelse2021.xml
@@ -4395,6 +4465,7 @@ achorsens,AC Horsens,89943728,2022,2022-01-01,2022-12-31,cash_flow,cash_flow_inv
 achorsens,AC Horsens,89943728,2022,2022-01-01,2022-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-234380.0,DKK,consolidated,offentliggorelse2022.xml
 achorsens,AC Horsens,89943728,2022,2022-01-01,2022-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,3789302.0,DKK,consolidated,offentliggorelse2022.xml
 achorsens,AC Horsens,89943728,2022,2022-01-01,2022-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,870469.0,DKK,consolidated,offentliggorelse2022.xml
+achorsens,AC Horsens,89943728,2022,2022-01-01,2022-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,9287338.0,DKK,consolidated,offentliggorelse2022.xml
 achorsens,AC Horsens,89943728,2022,,2022-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,33722936.0,DKK,consolidated,offentliggorelse2022.xml
 achorsens,AC Horsens,89943728,2022,,2022-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,6820346.0,DKK,consolidated,offentliggorelse2022.xml
 achorsens,AC Horsens,89943728,2022,,2022-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,26902590.0,DKK,consolidated,offentliggorelse2022.xml
@@ -4433,6 +4504,7 @@ achorsens,AC Horsens,89943728,2023,2023-01-01,2023-12-31,cash_flow,cash_flow_inv
 achorsens,AC Horsens,89943728,2023,2023-01-01,2023-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,25489794.0,DKK,consolidated,offentliggorelse2023.xml
 achorsens,AC Horsens,89943728,2023,2023-01-01,2023-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,4295680.0,DKK,consolidated,offentliggorelse2023.xml
 achorsens,AC Horsens,89943728,2023,2023-01-01,2023-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,670084.0,DKK,consolidated,offentliggorelse2023.xml
+achorsens,AC Horsens,89943728,2023,2023-01-01,2023-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,12464935.0,DKK,consolidated,offentliggorelse2023.xml
 achorsens,AC Horsens,89943728,2023,,2023-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,64219960.0,DKK,consolidated,offentliggorelse2023.xml
 achorsens,AC Horsens,89943728,2023,,2023-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,6738593.0,DKK,consolidated,offentliggorelse2023.xml
 achorsens,AC Horsens,89943728,2023,,2023-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,57481367.0,DKK,consolidated,offentliggorelse2023.xml
@@ -4469,6 +4541,7 @@ achorsens,AC Horsens,89943728,2024,2024-01-01,2024-12-31,cash_flow,cash_flow_inv
 achorsens,AC Horsens,89943728,2024,2024-01-01,2024-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,65793488.0,DKK,consolidated,offentliggorelse2024.xml
 achorsens,AC Horsens,89943728,2024,2024-01-01,2024-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,42320364.0,DKK,consolidated,offentliggorelse2024.xml
 achorsens,AC Horsens,89943728,2024,2024-01-01,2024-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,7625456.0,DKK,consolidated,offentliggorelse2024.xml
+achorsens,AC Horsens,89943728,2024,2024-01-01,2024-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,11180036.0,DKK,consolidated,offentliggorelse2024.xml
 achorsens,AC Horsens,89943728,2024,,2024-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,67611056.0,DKK,consolidated,offentliggorelse2024.xml
 achorsens,AC Horsens,89943728,2024,,2024-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,52529088.0,DKK,consolidated,offentliggorelse2024.xml
 achorsens,AC Horsens,89943728,2024,,2024-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,15081968.0,DKK,consolidated,offentliggorelse2024.xml
@@ -4502,6 +4575,7 @@ achorsens,AC Horsens,89943728,2025,2025-01-01,2025-12-31,cash_flow,cash_flow_inv
 achorsens,AC Horsens,89943728,2025,2025-01-01,2025-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,106838367.0,DKK,consolidated,offentliggorelse2025.xml
 achorsens,AC Horsens,89943728,2025,2025-01-01,2025-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,43932943.0,DKK,consolidated,offentliggorelse2025.xml
 achorsens,AC Horsens,89943728,2025,2025-01-01,2025-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,3709701.0,DKK,consolidated,offentliggorelse2025.xml
+achorsens,AC Horsens,89943728,2025,2025-01-01,2025-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,7814284.0,DKK,consolidated,offentliggorelse2025.xml
 achorsens,AC Horsens,89943728,2025,,2025-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,87316168.0,DKK,consolidated,offentliggorelse2025.xml
 achorsens,AC Horsens,89943728,2025,,2025-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,62082617.0,DKK,consolidated,offentliggorelse2025.xml
 achorsens,AC Horsens,89943728,2025,,2025-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,25233551.0,DKK,consolidated,offentliggorelse2025.xml
@@ -4815,6 +4889,7 @@ brøndby,Brøndby IF,83933410,2013,2013-01-01,2013-12-31,cash_flow,cash_flow_fin
 brøndby,Brøndby IF,83933410,2013,2013-01-01,2013-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,99008000.0,DKK,consolidated,offentliggorelse2014.xml
 brøndby,Brøndby IF,83933410,2013,2013-01-01,2013-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,27155000.0,DKK,consolidated,offentliggorelse2014.xml
 brøndby,Brøndby IF,83933410,2013,2013-01-01,2013-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,2583000.0,DKK,consolidated,offentliggorelse2014.xml
+brøndby,Brøndby IF,83933410,2013,2013-01-01,2013-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,9711000.0,DKK,consolidated,offentliggorelse2014.xml
 brøndby,Brøndby IF,83933410,2013,,2013-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,353047000.0,DKK,consolidated,offentliggorelse2014.xml
 brøndby,Brøndby IF,83933410,2013,,2013-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,232447000.0,DKK,consolidated,offentliggorelse2014.xml
 brøndby,Brøndby IF,83933410,2013,,2013-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,120600000.0,DKK,consolidated,offentliggorelse2014.xml
@@ -4844,6 +4919,7 @@ brøndby,Brøndby IF,83933410,2014,2014-01-01,2014-12-31,cash_flow,cash_flow_fin
 brøndby,Brøndby IF,83933410,2014,2014-01-01,2014-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-68047000.0,DKK,consolidated,offentliggorelse2014.xml
 brøndby,Brøndby IF,83933410,2014,2014-01-01,2014-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,31478000.0,DKK,consolidated,offentliggorelse2014.xml
 brøndby,Brøndby IF,83933410,2014,2014-01-01,2014-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,7747000.0,DKK,consolidated,offentliggorelse2014.xml
+brøndby,Brøndby IF,83933410,2014,2014-01-01,2014-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,8367000.0,DKK,consolidated,offentliggorelse2014.xml
 brøndby,Brøndby IF,83933410,2014,,2014-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,198038000.0,DKK,consolidated,offentliggorelse2014.xml
 brøndby,Brøndby IF,83933410,2014,,2014-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,140389000.0,DKK,consolidated,offentliggorelse2014.xml
 brøndby,Brøndby IF,83933410,2014,,2014-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,57649000.0,DKK,consolidated,offentliggorelse2014.xml
@@ -4873,6 +4949,7 @@ brøndby,Brøndby IF,83933410,2015,2015-01-01,2015-12-31,cash_flow,cash_flow_fin
 brøndby,Brøndby IF,83933410,2015,2015-01-01,2015-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-25471000.0,DKK,consolidated,offentliggorelse2015.xml
 brøndby,Brøndby IF,83933410,2015,2015-01-01,2015-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,22157000.0,DKK,consolidated,offentliggorelse2015.xml
 brøndby,Brøndby IF,83933410,2015,2015-01-01,2015-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,3983000.0,DKK,consolidated,offentliggorelse2015.xml
+brøndby,Brøndby IF,83933410,2015,2015-01-01,2015-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,21238000.0,DKK,consolidated,offentliggorelse2015.xml
 brøndby,Brøndby IF,83933410,2015,,2015-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,184708000.0,DKK,consolidated,offentliggorelse2015.xml
 brøndby,Brøndby IF,83933410,2015,,2015-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,139773000.0,DKK,consolidated,offentliggorelse2015.xml
 brøndby,Brøndby IF,83933410,2015,,2015-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,44935000.0,DKK,consolidated,offentliggorelse2015.xml
@@ -4902,6 +4979,7 @@ brøndby,Brøndby IF,83933410,2016,2016-01-01,2016-12-31,cash_flow,cash_flow_fin
 brøndby,Brøndby IF,83933410,2016,2016-01-01,2016-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,24348000.0,DKK,consolidated,offentliggorelse2017.xml
 brøndby,Brøndby IF,83933410,2016,2016-01-01,2016-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,17024000.0,DKK,consolidated,offentliggorelse2017.xml
 brøndby,Brøndby IF,83933410,2016,2016-01-01,2016-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,8850000.0,DKK,consolidated,offentliggorelse2017.xml
+brøndby,Brøndby IF,83933410,2016,2016-01-01,2016-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,42880000.0,DKK,consolidated,offentliggorelse2017.xml
 brøndby,Brøndby IF,83933410,2016,,2016-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,182609000.0,DKK,consolidated,offentliggorelse2017.xml
 brøndby,Brøndby IF,83933410,2016,,2016-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,131296000.0,DKK,consolidated,offentliggorelse2017.xml
 brøndby,Brøndby IF,83933410,2016,,2016-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,51313000.0,DKK,consolidated,offentliggorelse2017.xml
@@ -4930,6 +5008,7 @@ brøndby,Brøndby IF,83933410,2017,2017-01-01,2017-12-31,cash_flow,cash_flow_fin
 brøndby,Brøndby IF,83933410,2017,2017-01-01,2017-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-32989000.0,DKK,consolidated,offentliggorelse2017.xml
 brøndby,Brøndby IF,83933410,2017,2017-01-01,2017-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,42899000.0,DKK,consolidated,offentliggorelse2017.xml
 brøndby,Brøndby IF,83933410,2017,2017-01-01,2017-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,33806000.0,DKK,consolidated,offentliggorelse2017.xml
+brøndby,Brøndby IF,83933410,2017,2017-01-01,2017-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,15656000.0,DKK,consolidated,offentliggorelse2017.xml
 brøndby,Brøndby IF,83933410,2017,,2017-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,188541000.0,DKK,consolidated,offentliggorelse2017.xml
 brøndby,Brøndby IF,83933410,2017,,2017-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,168199000.0,DKK,consolidated,offentliggorelse2017.xml
 brøndby,Brøndby IF,83933410,2017,,2017-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,20342000.0,DKK,consolidated,offentliggorelse2017.xml
@@ -4958,6 +5037,7 @@ brøndby,Brøndby IF,83933410,2018,2018-01-01,2018-12-31,cash_flow,cash_flow_fin
 brøndby,Brøndby IF,83933410,2018,2018-01-01,2018-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-2501000.0,DKK,consolidated,offentliggorelse2018.xml
 brøndby,Brøndby IF,83933410,2018,2018-01-01,2018-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,46031000.0,DKK,consolidated,offentliggorelse2018.xml
 brøndby,Brøndby IF,83933410,2018,2018-01-01,2018-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,32601000.0,DKK,consolidated,offentliggorelse2018.xml
+brøndby,Brøndby IF,83933410,2018,2018-01-01,2018-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,47319000.0,DKK,consolidated,offentliggorelse2018.xml
 brøndby,Brøndby IF,83933410,2018,,2018-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,259032000.0,DKK,consolidated,offentliggorelse2018.xml
 brøndby,Brøndby IF,83933410,2018,,2018-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,221102000.0,DKK,consolidated,offentliggorelse2018.xml
 brøndby,Brøndby IF,83933410,2018,,2018-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,37930000.0,DKK,consolidated,offentliggorelse2018.xml
@@ -4987,6 +5067,7 @@ brøndby,Brøndby IF,83933410,2019,2019-01-01,2019-12-31,cash_flow,cash_flow_fin
 brøndby,Brøndby IF,83933410,2019,2019-01-01,2019-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,3633000.0,DKK,consolidated,offentliggorelse2019.xml
 brøndby,Brøndby IF,83933410,2019,2019-01-01,2019-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,33511000.0,DKK,consolidated,offentliggorelse2019.xml
 brøndby,Brøndby IF,83933410,2019,2019-01-01,2019-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,12354000.0,DKK,consolidated,offentliggorelse2019.xml
+brøndby,Brøndby IF,83933410,2019,2019-01-01,2019-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,10091000.0,DKK,consolidated,offentliggorelse2019.xml
 brøndby,Brøndby IF,83933410,2019,,2019-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,242694000.0,DKK,consolidated,offentliggorelse2019.xml
 brøndby,Brøndby IF,83933410,2019,,2019-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,218758000.0,DKK,consolidated,offentliggorelse2019.xml
 brøndby,Brøndby IF,83933410,2019,,2019-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,23936000.0,DKK,consolidated,offentliggorelse2019.xml
@@ -5017,6 +5098,7 @@ brøndby,Brøndby IF,83933410,2020,2020-01-01,2020-12-31,cash_flow,cash_flow_fin
 brøndby,Brøndby IF,83933410,2020,2020-01-01,2020-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,18654000.0,DKK,consolidated,offentliggorelse2020.xml
 brøndby,Brøndby IF,83933410,2020,2020-01-01,2020-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,11039000.0,DKK,consolidated,offentliggorelse2020.xml
 brøndby,Brøndby IF,83933410,2020,2020-01-01,2020-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,15687000.0,DKK,consolidated,offentliggorelse2020.xml
+brøndby,Brøndby IF,83933410,2020,2020-01-01,2020-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,15270000.0,DKK,consolidated,offentliggorelse2020.xml
 brøndby,Brøndby IF,83933410,2020,,2020-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,255082000.0,DKK,consolidated,offentliggorelse2020.xml
 brøndby,Brøndby IF,83933410,2020,,2020-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,190456000.0,DKK,consolidated,offentliggorelse2020.xml
 brøndby,Brøndby IF,83933410,2020,,2020-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,64626000.0,DKK,consolidated,offentliggorelse2020.xml
@@ -5045,6 +5127,7 @@ brøndby,Brøndby IF,83933410,2021,2021-01-01,2021-12-31,cash_flow,cash_flow_fin
 brøndby,Brøndby IF,83933410,2021,2021-01-01,2021-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,44818000.0,DKK,parent_only,offentliggorelse2021.xml
 brøndby,Brøndby IF,83933410,2021,2021-01-01,2021-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,33570000.0,DKK,parent_only,offentliggorelse2021.xml
 brøndby,Brøndby IF,83933410,2021,2021-01-01,2021-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,11484000.0,DKK,parent_only,offentliggorelse2021.xml
+brøndby,Brøndby IF,83933410,2021,2021-01-01,2021-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,39032000.0,DKK,parent_only,offentliggorelse2021.xml
 brøndby,Brøndby IF,83933410,2021,,2021-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,205196000.0,DKK,consolidated,offentliggorelse2021.xml
 brøndby,Brøndby IF,83933410,2021,,2021-12-31,balance_sheet,intangible_assets,Immaterielle anlægsaktiver,Intangible assets,monetary,63330000.0,DKK,parent_only,offentliggorelse2021.xml
 brøndby,Brøndby IF,83933410,2021,,2021-12-31,balance_sheet,property_plant_equipment,Materielle anlægsaktiver,"Property, plant and equipment",monetary,141866000.0,DKK,parent_only,offentliggorelse2021.xml
@@ -5068,6 +5151,7 @@ brøndby,Brøndby IF,83933410,2022,2022-01-01,2022-12-31,cash_flow,cash_flow_fin
 brøndby,Brøndby IF,83933410,2022,2022-01-01,2022-12-31,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,-36011000.0,DKK,parent_only,2022.xml
 brøndby,Brøndby IF,83933410,2022,2022-01-01,2022-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,92469000.0,DKK,parent_only,2022.xml
 brøndby,Brøndby IF,83933410,2022,2022-01-01,2022-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,9667000.0,DKK,parent_only,2022.xml
+brøndby,Brøndby IF,83933410,2022,2022-01-01,2022-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,65599000.0,DKK,parent_only,2022.xml
 brøndby,Brøndby IF,83933410,2022,,2022-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,285540000.0,DKK,consolidated,2022.xml
 brøndby,Brøndby IF,83933410,2022,,2022-12-31,balance_sheet,intangible_assets,Immaterielle anlægsaktiver,Intangible assets,monetary,121979000.0,DKK,parent_only,2022.xml
 brøndby,Brøndby IF,83933410,2022,,2022-12-31,balance_sheet,property_plant_equipment,Materielle anlægsaktiver,"Property, plant and equipment",monetary,146189000.0,DKK,parent_only,2022.xml
@@ -5095,6 +5179,7 @@ brøndby,Brøndby IF,83933410,2024,2023-01-01,2024-06-30,cash_flow,cash_flow_fin
 brøndby,Brøndby IF,83933410,2024,2023-01-01,2024-06-30,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,16719000.0,DKK,consolidated,offentliggorelse2025.xml
 brøndby,Brøndby IF,83933410,2024,2023-01-01,2024-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,145510000.0,DKK,consolidated,offentliggorelse2025.xml
 brøndby,Brøndby IF,83933410,2024,2023-01-01,2024-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,29605000.0,DKK,consolidated,offentliggorelse2025.xml
+brøndby,Brøndby IF,83933410,2024,2023-01-01,2024-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,99305000.0,DKK,consolidated,offentliggorelse2025.xml
 brøndby,Brøndby IF,83933410,2024,,2024-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,426307000.0,DKK,consolidated,offentliggorelse2025.xml
 brøndby,Brøndby IF,83933410,2024,,2024-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,318270000.0,DKK,consolidated,offentliggorelse2023.xml
 brøndby,Brøndby IF,83933410,2024,,2024-06-30,balance_sheet,intangible_assets,Immaterielle anlægsaktiver,Intangible assets,monetary,136645000.0,DKK,consolidated,offentliggorelse2025.xml
@@ -5123,6 +5208,7 @@ brøndby,Brøndby IF,213800DAZ89VABJPBD93,2025,2024-07-01,2025-06-30,cash_flow,c
 brøndby,Brøndby IF,213800DAZ89VABJPBD93,2025,2024-07-01,2025-06-30,cash_flow,net_change_in_cash,Årets forskydning i likvider,Net increase/decrease in cash and cash equivalents,monetary,90825000.0,DKK,consolidated,offentliggorelse2025.xml
 brøndby,Brøndby IF,213800DAZ89VABJPBD93,2025,2024-07-01,2025-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,76521000.0,DKK,consolidated,offentliggorelse2025.xml
 brøndby,Brøndby IF,213800DAZ89VABJPBD93,2025,2024-07-01,2025-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,10065000.0,DKK,consolidated,offentliggorelse2025.xml
+brøndby,Brøndby IF,213800DAZ89VABJPBD93,2025,2024-07-01,2025-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,55389000.0,DKK,consolidated,offentliggorelse2025.xml
 brøndby,Brøndby IF,213800DAZ89VABJPBD93,2025,,2025-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,483883000.0,DKK,consolidated,offentliggorelse2025.xml
 brøndby,Brøndby IF,213800DAZ89VABJPBD93,2025,,2025-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,277500000.0,DKK,consolidated,offentliggorelse2025.xml
 brøndby,Brøndby IF,213800DAZ89VABJPBD93,2025,,2025-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,206383000.0,DKK,consolidated,offentliggorelse_2026.zip!BIF-2026-06-30-da/reports/BIF-2026-06-30-da.xhtml
@@ -5180,6 +5266,7 @@ esbjerg,Esbjerg fB,15619376,2014,2014-01-01,2014-12-31,cash_flow,cash_flow_finan
 esbjerg,Esbjerg fB,15619376,2014,2014-01-01,2014-12-31,cash_flow,dividend_paid,Udbetalt udbytte,Dividend paid,monetary,0.0,DKK,consolidated,offentliggorelse2015.xml
 esbjerg,Esbjerg fB,15619376,2014,2014-01-01,2014-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,15732000.0,DKK,consolidated,offentliggorelse2015.xml
 esbjerg,Esbjerg fB,15619376,2014,2014-01-01,2014-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,1307000.0,DKK,consolidated,offentliggorelse2015.xml
+esbjerg,Esbjerg fB,15619376,2014,2014-01-01,2014-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,16765000.0,DKK,consolidated,offentliggorelse2015.xml
 esbjerg,Esbjerg fB,15619376,2014,,2014-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,61566000.0,DKK,consolidated,offentliggorelse2015.xml
 esbjerg,Esbjerg fB,15619376,2014,,2014-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,21792000.0,DKK,consolidated,offentliggorelse2015.xml
 esbjerg,Esbjerg fB,15619376,2014,,2014-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,39774000.0,DKK,consolidated,offentliggorelse2015.xml
@@ -5215,6 +5302,7 @@ esbjerg,Esbjerg fB,15619376,2015,2015-01-01,2015-12-31,cash_flow,cash_flow_finan
 esbjerg,Esbjerg fB,15619376,2015,2015-01-01,2015-12-31,cash_flow,dividend_paid,Udbetalt udbytte,Dividend paid,monetary,0.0,DKK,consolidated,offentliggorelse2015.xml
 esbjerg,Esbjerg fB,15619376,2015,2015-01-01,2015-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,19907000.0,DKK,consolidated,offentliggorelse2015.xml
 esbjerg,Esbjerg fB,15619376,2015,2015-01-01,2015-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,3484000.0,DKK,consolidated,offentliggorelse2015.xml
+esbjerg,Esbjerg fB,15619376,2015,2015-01-01,2015-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,25754000.0,DKK,consolidated,offentliggorelse2015.xml
 esbjerg,Esbjerg fB,15619376,2015,,2015-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,58481000.0,DKK,consolidated,offentliggorelse2015.xml
 esbjerg,Esbjerg fB,15619376,2015,,2015-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,31250000.0,DKK,consolidated,offentliggorelse2015.xml
 esbjerg,Esbjerg fB,15619376,2015,,2015-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,27231000.0,DKK,consolidated,offentliggorelse2015.xml
@@ -5252,6 +5340,7 @@ esbjerg,Esbjerg fB,15619376,2016,2016-01-01,2016-12-31,cash_flow,cash_flow_finan
 esbjerg,Esbjerg fB,15619376,2016,2016-01-01,2016-12-31,cash_flow,dividend_paid,Udbetalt udbytte,Dividend paid,monetary,0.0,DKK,consolidated,offentliggorelse2016.xml
 esbjerg,Esbjerg fB,15619376,2016,2016-01-01,2016-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,7994000.0,DKK,consolidated,offentliggorelse2016.xml
 esbjerg,Esbjerg fB,15619376,2016,2016-01-01,2016-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,2756000.0,DKK,consolidated,offentliggorelse2016.xml
+esbjerg,Esbjerg fB,15619376,2016,2016-01-01,2016-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,6331000.0,DKK,consolidated,offentliggorelse2016.xml
 esbjerg,Esbjerg fB,15619376,2016,,2016-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,33050000.0,DKK,consolidated,offentliggorelse2016.xml
 esbjerg,Esbjerg fB,15619376,2016,,2016-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,19320000.0,DKK,consolidated,offentliggorelse2016.xml
 esbjerg,Esbjerg fB,15619376,2016,,2016-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,13730000.0,DKK,consolidated,offentliggorelse2016.xml
@@ -8771,6 +8860,7 @@ silkeborg,Silkeborg IF,26397731,2016,2016-01-01,2016-12-31,cash_flow,cash_flow_i
 silkeborg,Silkeborg IF,26397731,2016,2016-01-01,2016-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,64622000.0,DKK,consolidated,offentliggorelse2016.xml
 silkeborg,Silkeborg IF,26397731,2016,2016-01-01,2016-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,557000.0,DKK,consolidated,offentliggorelse2016.xml
 silkeborg,Silkeborg IF,26397731,2016,2016-01-01,2016-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,48019000.0,DKK,consolidated,offentliggorelse2016.xml
+silkeborg,Silkeborg IF,26397731,2016,2016-01-01,2016-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,0.0,DKK,consolidated,offentliggorelse2017.xml
 silkeborg,Silkeborg IF,26397731,2016,,2016-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,77277000.0,DKK,consolidated,offentliggorelse2016.xml
 silkeborg,Silkeborg IF,26397731,2016,,2016-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,54740000.0,DKK,consolidated,offentliggorelse2016.xml
 silkeborg,Silkeborg IF,26397731,2016,,2016-12-31,balance_sheet,intangible_assets,Immaterielle anlægsaktiver,Intangible assets,monetary,583000.0,DKK,consolidated,offentliggorelse2016.xml
@@ -8804,6 +8894,7 @@ silkeborg,Silkeborg IF,26397731,2017,2017-01-01,2017-12-31,cash_flow,cash_flow_i
 silkeborg,Silkeborg IF,26397731,2017,2017-01-01,2017-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,26218000.0,DKK,consolidated,offentliggorelse2017.xml
 silkeborg,Silkeborg IF,26397731,2017,2017-01-01,2017-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,692000.0,DKK,consolidated,offentliggorelse2017.xml
 silkeborg,Silkeborg IF,26397731,2017,2017-01-01,2017-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,44754000.0,DKK,consolidated,offentliggorelse2017.xml
+silkeborg,Silkeborg IF,26397731,2017,2017-01-01,2017-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,0.0,DKK,consolidated,offentliggorelse2017.xml
 silkeborg,Silkeborg IF,26397731,2017,,2017-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,99388000.0,DKK,consolidated,offentliggorelse2017.xml
 silkeborg,Silkeborg IF,26397731,2017,,2017-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,95735000.0,DKK,consolidated,offentliggorelse2017.xml
 silkeborg,Silkeborg IF,26397731,2017,,2017-12-31,balance_sheet,intangible_assets,Immaterielle anlægsaktiver,Intangible assets,monetary,910000.0,DKK,consolidated,offentliggorelse2017.xml
@@ -8837,6 +8928,7 @@ silkeborg,Silkeborg IF,26397731,2018,2018-01-01,2018-12-31,cash_flow,cash_flow_i
 silkeborg,Silkeborg IF,26397731,2018,2018-01-01,2018-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,5720000.0,DKK,consolidated,offentliggorelse2018.xml
 silkeborg,Silkeborg IF,26397731,2018,2018-01-01,2018-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,2874000.0,DKK,consolidated,offentliggorelse2018.xml
 silkeborg,Silkeborg IF,26397731,2018,2018-01-01,2018-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,3355000.0,DKK,consolidated,offentliggorelse2018.xml
+silkeborg,Silkeborg IF,26397731,2018,2018-01-01,2018-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,25876000.0,DKK,consolidated,offentliggorelse2018.xml
 silkeborg,Silkeborg IF,26397731,2018,,2018-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,100057000.0,DKK,consolidated,offentliggorelse2018.xml
 silkeborg,Silkeborg IF,26397731,2018,,2018-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,93905000.0,DKK,consolidated,offentliggorelse2018.xml
 silkeborg,Silkeborg IF,26397731,2018,,2018-12-31,balance_sheet,intangible_assets,Immaterielle anlægsaktiver,Intangible assets,monetary,1197000.0,DKK,consolidated,offentliggorelse2018.xml
@@ -8874,6 +8966,7 @@ silkeborg,Silkeborg IF,26397731,2019,2019-01-01,2019-12-31,cash_flow,cash_flow_i
 silkeborg,Silkeborg IF,26397731,2019,2019-01-01,2019-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,5625000.0,DKK,consolidated,offentliggorelse2019.xml
 silkeborg,Silkeborg IF,26397731,2019,2019-01-01,2019-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,1065000.0,DKK,consolidated,offentliggorelse2019.xml
 silkeborg,Silkeborg IF,26397731,2019,2019-01-01,2019-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,2129000.0,DKK,consolidated,offentliggorelse2019.xml
+silkeborg,Silkeborg IF,26397731,2019,2019-01-01,2019-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,24465000.0,DKK,consolidated,offentliggorelse2019.xml
 silkeborg,Silkeborg IF,26397731,2019,,2019-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,109567000.0,DKK,consolidated,offentliggorelse2019.xml
 silkeborg,Silkeborg IF,26397731,2019,,2019-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,90412000.0,DKK,consolidated,offentliggorelse2019.xml
 silkeborg,Silkeborg IF,26397731,2019,,2019-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,19155000.0,DKK,consolidated,offentliggorelse2020.xml
@@ -8913,6 +9006,7 @@ silkeborg,Silkeborg IF,26397731,2020,2020-01-01,2020-12-31,cash_flow,cash_flow_i
 silkeborg,Silkeborg IF,26397731,2020,2020-01-01,2020-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-20581000.0,DKK,consolidated,offentliggorelse2020.xml
 silkeborg,Silkeborg IF,26397731,2020,2020-01-01,2020-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,4162000.0,DKK,consolidated,offentliggorelse2020.xml
 silkeborg,Silkeborg IF,26397731,2020,2020-01-01,2020-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,718000.0,DKK,consolidated,offentliggorelse2020.xml
+silkeborg,Silkeborg IF,26397731,2020,2020-01-01,2020-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,28526000.0,DKK,consolidated,offentliggorelse2020.xml
 silkeborg,Silkeborg IF,26397731,2020,,2020-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,125260000.0,DKK,consolidated,offentliggorelse2020.xml
 silkeborg,Silkeborg IF,26397731,2020,,2020-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,86344000.0,DKK,consolidated,offentliggorelse2020.xml
 silkeborg,Silkeborg IF,26397731,2020,,2020-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,38916000.0,DKK,consolidated,offentliggorelse2020.xml
@@ -8946,6 +9040,7 @@ silkeborg,Silkeborg IF,26397731,2021,2021-01-01,2021-12-31,cash_flow,cash_flow_i
 silkeborg,Silkeborg IF,26397731,2021,2021-01-01,2021-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-2236000.0,DKK,consolidated,offentliggorelse2021.xml
 silkeborg,Silkeborg IF,26397731,2021,2021-01-01,2021-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,2652000.0,DKK,consolidated,offentliggorelse2021.xml
 silkeborg,Silkeborg IF,26397731,2021,2021-01-01,2021-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,864000.0,DKK,consolidated,offentliggorelse2021.xml
+silkeborg,Silkeborg IF,26397731,2021,2021-01-01,2021-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,8418000.0,DKK,consolidated,offentliggorelse2021.xml
 silkeborg,Silkeborg IF,26397731,2021,,2021-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,109131000.0,DKK,consolidated,offentliggorelse2021.xml
 silkeborg,Silkeborg IF,26397731,2021,,2021-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,80910000.0,DKK,consolidated,offentliggorelse2021.xml
 silkeborg,Silkeborg IF,26397731,2021,,2021-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,28221000.0,DKK,consolidated,offentliggorelse2021.xml
@@ -8979,6 +9074,7 @@ silkeborg,Silkeborg IF,26397731,2022,2022-01-01,2022-12-31,cash_flow,cash_flow_i
 silkeborg,Silkeborg IF,26397731,2022,2022-01-01,2022-12-31,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-6355000.0,DKK,consolidated,offentliggorelse2022.xml
 silkeborg,Silkeborg IF,26397731,2022,2022-01-01,2022-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,6375000.0,DKK,consolidated,offentliggorelse2022.xml
 silkeborg,Silkeborg IF,26397731,2022,2022-01-01,2022-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,7858000.0,DKK,consolidated,offentliggorelse2022.xml
+silkeborg,Silkeborg IF,26397731,2022,2022-01-01,2022-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,45940000.0,DKK,consolidated,offentliggorelse2022.xml
 silkeborg,Silkeborg IF,26397731,2022,,2022-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,174175000.0,DKK,consolidated,offentliggorelse2022.xml
 silkeborg,Silkeborg IF,26397731,2022,,2022-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,84695000.0,DKK,consolidated,offentliggorelse2022.xml
 silkeborg,Silkeborg IF,26397731,2022,,2022-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,89480000.0,DKK,consolidated,offentliggorelse2022.xml
@@ -9013,6 +9109,7 @@ silkeborg,Silkeborg IF,26397731,2023,2023-01-01,2023-12-31,cash_flow,cash_flow_f
 silkeborg,Silkeborg IF,26397731,2023,2023-01-01,2023-12-31,cash_flow,dividend_paid,Udbetalt udbytte,Dividend paid,monetary,0.0,DKK,consolidated,offentliggorelse2024.xml
 silkeborg,Silkeborg IF,26397731,2023,2023-01-01,2023-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,4685000.0,DKK,consolidated,offentliggorelse2023.xml
 silkeborg,Silkeborg IF,26397731,2023,2023-01-01,2023-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,2234000.0,DKK,consolidated,offentliggorelse2023.xml
+silkeborg,Silkeborg IF,26397731,2023,2023-01-01,2023-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,42814000.0,DKK,consolidated,offentliggorelse2023.xml
 silkeborg,Silkeborg IF,26397731,2023,,2023-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,185099000.0,DKK,consolidated,offentliggorelse2023.xml
 silkeborg,Silkeborg IF,26397731,2023,,2023-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,77118000.0,DKK,consolidated,offentliggorelse2023.xml
 silkeborg,Silkeborg IF,26397731,2023,,2023-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,107981000.0,DKK,consolidated,offentliggorelse2023.xml
@@ -9047,6 +9144,7 @@ silkeborg,Silkeborg IF,26397731,2024,2024-01-01,2024-12-31,cash_flow,cash_flow_f
 silkeborg,Silkeborg IF,26397731,2024,2024-01-01,2024-12-31,cash_flow,dividend_paid,Udbetalt udbytte,Dividend paid,monetary,50000000.0,DKK,consolidated,offentliggorelse2024.xml
 silkeborg,Silkeborg IF,26397731,2024,2024-01-01,2024-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,15376000.0,DKK,consolidated,offentliggorelse2024.xml
 silkeborg,Silkeborg IF,26397731,2024,2024-01-01,2024-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,733000.0,DKK,consolidated,offentliggorelse2024.xml
+silkeborg,Silkeborg IF,26397731,2024,2024-01-01,2024-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,61723000.0,DKK,consolidated,offentliggorelse2024.xml
 silkeborg,Silkeborg IF,26397731,2024,,2024-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,155149000.0,DKK,consolidated,offentliggorelse2024.xml
 silkeborg,Silkeborg IF,26397731,2024,,2024-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,79634000.0,DKK,consolidated,offentliggorelse2024.xml
 silkeborg,Silkeborg IF,26397731,2024,,2024-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,75515000.0,DKK,consolidated,offentliggorelse2024.xml
@@ -9080,6 +9178,7 @@ silkeborg,Silkeborg IF,26397731,2025,2025-01-01,2025-12-31,cash_flow,cash_flow_f
 silkeborg,Silkeborg IF,26397731,2025,2025-01-01,2025-12-31,cash_flow,dividend_paid,Udbetalt udbytte,Dividend paid,monetary,13500000.0,DKK,consolidated,offentliggorelse2025.xml
 silkeborg,Silkeborg IF,26397731,2025,2025-01-01,2025-12-31,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,10255000.0,DKK,consolidated,offentliggorelse2025.xml
 silkeborg,Silkeborg IF,26397731,2025,2025-01-01,2025-12-31,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,1999000.0,DKK,consolidated,offentliggorelse2025.xml
+silkeborg,Silkeborg IF,26397731,2025,2025-01-01,2025-12-31,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,52287000.0,DKK,consolidated,offentliggorelse2025.xml
 silkeborg,Silkeborg IF,26397731,2025,,2025-12-31,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,148179000.0,DKK,consolidated,offentliggorelse2025.xml
 silkeborg,Silkeborg IF,26397731,2025,,2025-12-31,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,77116000.0,DKK,consolidated,offentliggorelse2025.xml
 silkeborg,Silkeborg IF,26397731,2025,,2025-12-31,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,71063000.0,DKK,consolidated,offentliggorelse2025.xml
@@ -9499,6 +9598,7 @@ sønderjyske,SønderjyskE,31588111,2014,2013-07-01,2014-06-30,cash_flow,cash_flo
 sønderjyske,SønderjyskE,31588111,2014,2013-07-01,2014-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,0.0,DKK,consolidated,X-E216AB94-20141209_142344_769_2014.xml
 sønderjyske,SønderjyskE,31588111,2014,2013-07-01,2014-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,0.0,DKK,consolidated,X-E216AB94-20141209_142344_769_2014.xml
 sønderjyske,SønderjyskE,31588111,2014,2013-07-01,2014-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,1412359.0,DKK,consolidated,X-E216AB94-20141209_142344_769_2014.xml
+sønderjyske,SønderjyskE,31588111,2014,2013-07-01,2014-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,0.0,DKK,consolidated,offentliggorelse2015.xml
 sønderjyske,SønderjyskE,31588111,2014,,2014-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,27404983.0,DKK,consolidated,X-E216AB94-20141209_142344_769_2014.xml
 sønderjyske,SønderjyskE,31588111,2014,,2014-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,2097666.0,DKK,consolidated,X-E216AB94-20141209_142344_769_2014.xml
 sønderjyske,SønderjyskE,31588111,2014,,2014-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,25307317.0,DKK,consolidated,X-E216AB94-20141209_142344_769_2014.xml
@@ -9701,6 +9801,7 @@ sønderjyske,SønderjyskE,31588111,2020,2019-07-01,2020-06-30,cash_flow,cash_flo
 sønderjyske,SønderjyskE,31588111,2020,2019-07-01,2020-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-4209713.0,DKK,consolidated,offentliggorelse2020.xml
 sønderjyske,SønderjyskE,31588111,2020,2019-07-01,2020-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,2222241.0,DKK,consolidated,offentliggorelse2020.xml
 sønderjyske,SønderjyskE,31588111,2020,2019-07-01,2020-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,1089836.0,DKK,consolidated,offentliggorelse2020.xml
+sønderjyske,SønderjyskE,31588111,2020,2019-07-01,2020-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,0.0,DKK,consolidated,offentliggorelse2021.xml
 sønderjyske,SønderjyskE,31588111,2020,,2020-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,43547173.0,DKK,consolidated,offentliggorelse2020.xml
 sønderjyske,SønderjyskE,31588111,2020,,2020-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,4324194.0,DKK,consolidated,offentliggorelse2020.xml
 sønderjyske,SønderjyskE,31588111,2020,,2020-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,39222979.0,DKK,consolidated,offentliggorelse2020.xml
@@ -9734,6 +9835,7 @@ sønderjyske,SønderjyskE,31588111,2021,2020-07-01,2021-06-30,cash_flow,cash_flo
 sønderjyske,SønderjyskE,31588111,2021,2020-07-01,2021-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,20063091.0,DKK,consolidated,offentliggorelse2021.xml
 sønderjyske,SønderjyskE,31588111,2021,2020-07-01,2021-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,6102338.0,DKK,consolidated,offentliggorelse2021.xml
 sønderjyske,SønderjyskE,31588111,2021,2020-07-01,2021-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,196792.0,DKK,consolidated,offentliggorelse2021.xml
+sønderjyske,SønderjyskE,31588111,2021,2020-07-01,2021-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,2839136.0,DKK,consolidated,offentliggorelse2021.xml
 sønderjyske,SønderjyskE,31588111,2021,,2021-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,43414063.0,DKK,consolidated,offentliggorelse2021.xml
 sønderjyske,SønderjyskE,31588111,2021,,2021-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,5646876.0,DKK,consolidated,offentliggorelse2021.xml
 sønderjyske,SønderjyskE,31588111,2021,,2021-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,37767187.0,DKK,consolidated,offentliggorelse2021.xml
@@ -11125,6 +11227,7 @@ viborg,Viborg FF,83073713,2020,2019-07-01,2020-06-30,cash_flow,cash_flow_investi
 viborg,Viborg FF,83073713,2020,2019-07-01,2020-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,375383.0,DKK,consolidated,offentliggorelse2021.xml
 viborg,Viborg FF,83073713,2020,2019-07-01,2020-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,1563911.0,DKK,consolidated,offentliggorelse2021.xml
 viborg,Viborg FF,83073713,2020,2019-07-01,2020-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,85480.0,DKK,consolidated,offentliggorelse2021.xml
+viborg,Viborg FF,83073713,2020,2019-07-01,2020-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,0.0,DKK,consolidated,offentliggorelse2021.xml
 viborg,Viborg FF,83073713,2020,,2020-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,18396050.0,DKK,consolidated,offentliggorelse2020.xml
 viborg,Viborg FF,83073713,2020,,2020-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,4034260.0,DKK,consolidated,offentliggorelse2020.xml
 viborg,Viborg FF,83073713,2020,,2020-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,14361790.0,DKK,consolidated,offentliggorelse2020.xml
@@ -11163,6 +11266,7 @@ viborg,Viborg FF,83073713,2021,2020-07-01,2021-06-30,cash_flow,cash_flow_investi
 viborg,Viborg FF,83073713,2021,2020-07-01,2021-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,42230672.0,DKK,consolidated,offentliggorelse2021.xml
 viborg,Viborg FF,83073713,2021,2020-07-01,2021-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,2787029.0,DKK,consolidated,offentliggorelse2021.xml
 viborg,Viborg FF,83073713,2021,2020-07-01,2021-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,610527.0,DKK,consolidated,offentliggorelse2021.xml
+viborg,Viborg FF,83073713,2021,2020-07-01,2021-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,125000.0,DKK,consolidated,offentliggorelse2021.xml
 viborg,Viborg FF,83073713,2021,,2021-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,74044867.0,DKK,consolidated,offentliggorelse2021.xml
 viborg,Viborg FF,83073713,2021,,2021-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,5813406.0,DKK,consolidated,offentliggorelse2021.xml
 viborg,Viborg FF,83073713,2021,,2021-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,68231461.0,DKK,consolidated,offentliggorelse2021.xml
@@ -11201,6 +11305,7 @@ viborg,Viborg FF,83073713,2022,2021-07-01,2022-06-30,cash_flow,cash_flow_investi
 viborg,Viborg FF,83073713,2022,2021-07-01,2022-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,-29373.0,DKK,consolidated,offentliggorelse2022.xml
 viborg,Viborg FF,83073713,2022,2021-07-01,2022-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,4514091.0,DKK,consolidated,offentliggorelse2022.xml
 viborg,Viborg FF,83073713,2022,2021-07-01,2022-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,4919215.0,DKK,consolidated,offentliggorelse2022.xml
+viborg,Viborg FF,83073713,2022,2021-07-01,2022-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,6750170.0,DKK,consolidated,offentliggorelse2022.xml
 viborg,Viborg FF,83073713,2022,,2022-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,75335663.0,DKK,consolidated,offentliggorelse2022.xml
 viborg,Viborg FF,83073713,2022,,2022-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,12377177.0,DKK,consolidated,offentliggorelse2022.xml
 viborg,Viborg FF,83073713,2022,,2022-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,62958486.0,DKK,consolidated,offentliggorelse2022.xml
@@ -11239,6 +11344,7 @@ viborg,Viborg FF,83073713,2023,2022-07-01,2023-06-30,cash_flow,cash_flow_financi
 viborg,Viborg FF,83073713,2023,2022-07-01,2023-06-30,cash_flow,dividend_paid,Udbetalt udbytte,Dividend paid,monetary,0.0,DKK,consolidated,offentliggorelse2024.xml
 viborg,Viborg FF,83073713,2023,2022-07-01,2023-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,17432652.0,DKK,consolidated,offentliggorelse2023.xml
 viborg,Viborg FF,83073713,2023,2022-07-01,2023-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,6891556.0,DKK,consolidated,offentliggorelse2023.xml
+viborg,Viborg FF,83073713,2023,2022-07-01,2023-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,31299658.0,DKK,consolidated,offentliggorelse2023.xml
 viborg,Viborg FF,83073713,2023,,2023-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,105636376.0,DKK,consolidated,offentliggorelse2023.xml
 viborg,Viborg FF,83073713,2023,,2023-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,29100154.0,DKK,consolidated,offentliggorelse2023.xml
 viborg,Viborg FF,83073713,2023,,2023-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,76536222.0,DKK,consolidated,offentliggorelse2023.xml
@@ -11278,6 +11384,7 @@ viborg,Viborg FF,83073713,2024,2023-07-01,2024-06-30,cash_flow,cash_flow_financi
 viborg,Viborg FF,83073713,2024,2023-07-01,2024-06-30,cash_flow,dividend_paid,Udbetalt udbytte,Dividend paid,monetary,-1000000.0,DKK,consolidated,offentliggorelse2024.xml
 viborg,Viborg FF,83073713,2024,2023-07-01,2024-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,20014316.0,DKK,consolidated,offentliggorelse2024.xml
 viborg,Viborg FF,83073713,2024,2023-07-01,2024-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,5189926.0,DKK,consolidated,offentliggorelse2024.xml
+viborg,Viborg FF,83073713,2024,2023-07-01,2024-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,57738682.0,DKK,consolidated,offentliggorelse2024.xml
 viborg,Viborg FF,83073713,2024,,2024-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,138223159.0,DKK,consolidated,offentliggorelse2024.xml
 viborg,Viborg FF,83073713,2024,,2024-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,40915054.0,DKK,consolidated,offentliggorelse2024.xml
 viborg,Viborg FF,83073713,2024,,2024-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,97308105.0,DKK,consolidated,offentliggorelse2024.xml
@@ -11317,6 +11424,7 @@ viborg,Viborg FF,83073713,2025,2024-07-01,2025-06-30,cash_flow,cash_flow_financi
 viborg,Viborg FF,83073713,2025,2024-07-01,2025-06-30,cash_flow,dividend_paid,Udbetalt udbytte,Dividend paid,monetary,0.0,DKK,consolidated,offentliggorelse2025.xml
 viborg,Viborg FF,83073713,2025,2024-07-01,2025-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,19739554.0,DKK,consolidated,offentliggorelse2025.xml
 viborg,Viborg FF,83073713,2025,2024-07-01,2025-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,7321659.0,DKK,consolidated,offentliggorelse2025.xml
+viborg,Viborg FF,83073713,2025,2024-07-01,2025-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,20799935.0,DKK,consolidated,offentliggorelse2025.xml
 viborg,Viborg FF,83073713,2025,,2025-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,124711195.0,DKK,consolidated,offentliggorelse2025.xml
 viborg,Viborg FF,83073713,2025,,2025-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,48437319.0,DKK,consolidated,offentliggorelse2025.xml
 viborg,Viborg FF,83073713,2025,,2025-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,76273876.0,DKK,consolidated,offentliggorelse2025.xml
@@ -11355,6 +11463,7 @@ viborg,Viborg FF,83073713,2026,2025-07-01,2026-06-30,cash_flow,cash_flow_investi
 viborg,Viborg FF,83073713,2026,2025-07-01,2026-06-30,cash_flow,cash_flow_financing,Pengestrøm fra finansieringsaktivitet,Cash flow from financing activities,monetary,34897634.0,DKK,consolidated,offentliggorelse2026.xml
 viborg,Viborg FF,83073713,2026,2025-07-01,2026-06-30,cash_flow,capex_intangible_assets,Køb af immaterielle anlægsaktiver,Purchase of intangible assets (incl. player registrations),monetary,14305829.0,DKK,consolidated,offentliggorelse2026.xml
 viborg,Viborg FF,83073713,2026,2025-07-01,2026-06-30,cash_flow,capex_property_plant_equipment,Køb af materielle anlægsaktiver,"Purchase of property, plant and equipment",monetary,21647222.0,DKK,consolidated,offentliggorelse2026.xml
+viborg,Viborg FF,83073713,2026,2025-07-01,2026-06-30,cash_flow,proceeds_intangible_assets,Salg af immaterielle anlægsaktiver,Proceeds from sale of intangible assets (incl. player registrations),monetary,50639572.0,DKK,consolidated,offentliggorelse2026.xml
 viborg,Viborg FF,83073713,2026,,2026-06-30,balance_sheet,total_assets,Aktiver i alt,Total assets,monetary,195440851.0,DKK,consolidated,offentliggorelse2026.xml
 viborg,Viborg FF,83073713,2026,,2026-06-30,balance_sheet,noncurrent_assets,Anlægsaktiver,Non-current assets,monetary,65016905.0,DKK,consolidated,offentliggorelse2026.xml
 viborg,Viborg FF,83073713,2026,,2026-06-30,balance_sheet,current_assets,Omsætningsaktiver,Current assets,monetary,130423946.0,DKK,consolidated,offentliggorelse2026.xml

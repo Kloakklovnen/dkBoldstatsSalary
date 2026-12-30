@@ -26,20 +26,21 @@ account_key;item_code;item_label_da;item_label_en;category;unit_type
 25;other_operating_income;Andre driftsindtægter;Other operating income;income_statement;monetary
 26;other_staff_costs;Andre personaleomkostninger;Other employee expense;income_statement;monetary
 27;pension_costs;Pensioner;Post-employment (pension) benefit expense;income_statement;monetary
-28;profit_before_tax;Resultat før skat;Profit/loss before tax;income_statement;monetary
-29;profit_loss;Årets resultat;Profit/loss for the year;income_statement;monetary
-30;property_plant_equipment;Materielle anlægsaktiver;Property, plant and equipment;balance_sheet;monetary
-31;provisions;Hensatte forpligtelser;Provisions;balance_sheet;monetary
-32;raw_materials_consumables;Vareforbrug;Raw materials and consumables used;income_statement;monetary
-33;retained_earnings;Overført resultat;Retained earnings;balance_sheet;monetary
-34;revenue;Nettoomsætning;Revenue;income_statement;monetary
-35;share_premium;Overkurs ved emission;Share premium;balance_sheet;monetary
-36;social_security_costs;Andre omkostninger til social sikring;Social security contributions;income_statement;monetary
-37;staff_costs_total;Personaleomkostninger i alt;Total employee benefits expense;income_statement;monetary
-38;tax_expense;Skat af årets resultat;Tax expense;income_statement;monetary
-39;total_assets;Aktiver i alt;Total assets;balance_sheet;monetary
-40;total_equity;Egenkapital i alt;Total equity;balance_sheet;monetary
-41;total_equity_and_liabilities;Passiver i alt;Total equity and liabilities;balance_sheet;monetary
-42;total_liabilities;Gældsforpligtelser i alt;Total liabilities;balance_sheet;monetary
-43;trade_receivables;Tilgodehavender fra salg;Trade receivables;balance_sheet;monetary
-44;wages_and_salaries;Løn og gager;Wages and salaries;income_statement;monetary
+28;proceeds_intangible_assets;Salg af immaterielle anlægsaktiver;Proceeds from sale of intangible assets (incl. player registrations);cash_flow;monetary
+29;profit_before_tax;Resultat før skat;Profit/loss before tax;income_statement;monetary
+30;profit_loss;Årets resultat;Profit/loss for the year;income_statement;monetary
+31;property_plant_equipment;Materielle anlægsaktiver;Property, plant and equipment;balance_sheet;monetary
+32;provisions;Hensatte forpligtelser;Provisions;balance_sheet;monetary
+33;raw_materials_consumables;Vareforbrug;Raw materials and consumables used;income_statement;monetary
+34;retained_earnings;Overført resultat;Retained earnings;balance_sheet;monetary
+35;revenue;Nettoomsætning;Revenue;income_statement;monetary
+36;share_premium;Overkurs ved emission;Share premium;balance_sheet;monetary
+37;social_security_costs;Andre omkostninger til social sikring;Social security contributions;income_statement;monetary
+38;staff_costs_total;Personaleomkostninger i alt;Total employee benefits expense;income_statement;monetary
+39;tax_expense;Skat af årets resultat;Tax expense;income_statement;monetary
+40;total_assets;Aktiver i alt;Total assets;balance_sheet;monetary
+41;total_equity;Egenkapital i alt;Total equity;balance_sheet;monetary
+42;total_equity_and_liabilities;Passiver i alt;Total equity and liabilities;balance_sheet;monetary
+43;total_liabilities;Gældsforpligtelser i alt;Total liabilities;balance_sheet;monetary
+44;trade_receivables;Tilgodehavender fra salg;Trade receivables;balance_sheet;monetary
+45;wages_and_salaries;Løn og gager;Wages and salaries;income_statement;monetary

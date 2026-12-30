@@ -98,6 +98,11 @@ CANONICAL_CONCEPTS = {
     # class via a dimension - a single whole-company figure.
     "capex_intangible_assets": ["PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities"],
     "capex_property_plant_equipment": ["PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities"],
+    # The other side of capex_intangible_assets: cash actually received in
+    # the year from selling intangible assets (for a football club, mainly
+    # transfer fees). Not the same as the booked transfer gain - instalments
+    # not yet paid by the buying club are not included.
+    "proceeds_intangible_assets": ["ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities"],
 }
 
 # Gross cost/expense line items are, by definition, a non-negative
@@ -193,6 +198,7 @@ CANONICAL_META = {
     "dividend_paid": ("Udbetalt udbytte", "Dividend paid", "monetary", "cash_flow"),
     "capex_intangible_assets": ("Køb af immaterielle anlægsaktiver", "Purchase of intangible assets (incl. player registrations)", "monetary", "cash_flow"),
     "capex_property_plant_equipment": ("Køb af materielle anlægsaktiver", "Purchase of property, plant and equipment", "monetary", "cash_flow"),
+    "proceeds_intangible_assets": ("Salg af immaterielle anlægsaktiver", "Proceeds from sale of intangible assets (incl. player registrations)", "monetary", "cash_flow"),
 }
 
 # Order to emit columns/rows in, for readability of output.
